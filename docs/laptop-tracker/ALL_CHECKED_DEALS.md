@@ -2,9 +2,9 @@
 ### Complete Exhaustive Telemetry, OEM Hardware Configurations, Pricing History, and Curatorial Verdicts
 
 [![Status](https://img.shields.io/badge/Directory-Active%20Archive-brightgreen?style=for-the-badge&logo=github)](https://github.com/Jabir-A-H/black-friday-deals)
-[![Total Audited](https://img.shields.io/badge/Total%20Audited-180%20Listings-blue?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
+[![Total Audited](https://img.shields.io/badge/Total%20Audited-181%20Listings-blue?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
 [![Active Curated](https://img.shields.io/badge/Active%20Tracked-56%20Models-success?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
-[![Archived / Filtered](https://img.shields.io/badge/Archived%20%2F%20Filtered-124%20Listings-lightgrey?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
+[![Archived / Filtered](https://img.shields.io/badge/Archived%20%2F%20Filtered-125%20Listings-lightgrey?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
 [![Back to Dashboard](https://img.shields.io/badge/%E2%86%90%20Back%20To-Main%20Dashboard-purple?style=for-the-badge)](../../README.md)
 
 **This comprehensive directory records every single laptop deal inspected, benchmarked, monitored, or archived across US retail and certified refurbished channels for the Black Friday Deal Tracker.**  
@@ -18,7 +18,7 @@
 * **[🥇 Tier 1: High Budget ($450 – $550 USD)](#-tier-1-high-budget-450--550-usd)** — RTX 4050/3050 GPUs, 10-core 12th/13th Gen, 32GB RAM
 * **[🥈 Tier 2: Mid Budget ($350 – $450 USD)](#-tier-2-mid-budget-350--450-usd)** — 16:10 Touchscreens, 360° convertibles, dual SODIMM workhorses, 12th Gen ThinkPads
 * **[🥉 Tier 3: Value Under $350 USD ($179 – $349 USD)](#-tier-3-value--convertibles-under-350-usd-179--349-usd)** — Sub-৳45k sweet spot, dual SODIMM 2-in-1s, ISV Quadro workstations
-* **[📦 Historical Archives & Disqualified Listings (#A1 – #A124)](#-historical-archives--disqualified-listings)** — Sold-out models, superseded configs, and throttled hardware warnings
+* **[📦 Historical Archives & Disqualified Listings (#A1 – #A125)](#-historical-archives--disqualified-listings)** — Sold-out models, superseded configs, and throttled hardware warnings
 
 ---
 
@@ -4222,5 +4222,24 @@ The following models were investigated, benchmarked, or tracked during prior swe
 
 ---
 
-<sub>The Master Directory of All Checked Laptop Deals is maintained and verified continuously with manufacturer-grade technical telemetry by the Black Friday Deal Tracker (56 active serialized models + 124 archived/disqualified listings = 180 total audited).</sub>
+### #A125: HP Victus 16 16.1" (16-d, 16-e, 16-r, 16-s, 16-t Series - 2022–2024 Models) Sub-$599–$699 Black Friday Circular Trap Featuring Notorious Screen Wobble, Hall Effect Lid Sensor Heat Degradation / "Black Screen Sleep Loop" Failure, Hollow Plastic Deck Flex, and Dim 250-Nit 45% NTSC Display (16.1" FHD 1920x1080 144Hz IPS Anti-Glare Display, AMD Ryzen 5 6600H / Ryzen 7 7840HS / Intel Core i5-12500H / Core i7-13700H, NVIDIA GeForce RTX 3050 / RTX 4050 / RTX 4060 6GB/8GB GDDR6, 8GB–16GB DDR5 RAM, 512GB–1TB PCIe NVMe SSD)
+* **Retailer / Platform:** Best Buy Direct / Walmart Direct / Micro Center / HP Direct Black Friday Circulars • **SKUs:** `16-d0013dx`, `16-e0010nr`, `16-r0059nr`, `16-s0010nr`, `Victus-16-16r`, `Victus-16-16s`
+* **Promotional Price:** **$599.99 – $699.99 USD** (~৳76,799 – ~৳89,599 bank / ~৳80,999 – ~৳94,499 landed) *(Original MSRP: $899.99 – $1,099.99)*
+* **Audit Status:** `DISQUALIFIED / UNREINFORCED SINGLE-CENTRAL HINGE DESIGN PRODUCING SEVERE SCREEN OSCILLATION ("SCREEN WOBBLE") UNDER TYPING, CRITICAL HALL EFFECT LID-CLOSE SENSOR POSITIONED DIRECTLY ADJACENT TO HIGH-HEAT EXHAUST SINK CAUSING PREMATURE THERMAL SENSOR FAILURE AND IRREVERSIBLE "BLACK SCREEN SLEEP LOOP" AT BOOT, CHEAP UN-REINFORCED PC-ABS PLASTIC PALMREST EXHIBITING PRONOUNCED DECK FLEX, DULL 250-NIT 45% NTSC 144HZ DISPLAY WITH 25MS GREY-TO-GREY SMEARING GHOSTING, AND BULKY PROPRIETARY 200W/230W BARREL CHARGER LACKING FULL-POWER TRAVEL USB-C PD GAMING: PROMINENTLY MARKETED AS A BUDGET-FRIENDLY 16.1" BIG-SCREEN GAMING POWERHOUSE, BUT COMPROMISED BY CRITICAL STRUCTURAL, DISPLAY, AND ELECTRICAL/THERMAL SENSOR INTEGRITY DEFICITS.`
+* **Audit Verdict:** **REJECTED UNDER STRUCTURAL HINGE RIGIDITY BENCHMARKS, THERMAL SHIELDING & SENSOR RELIABILITY CRITERIA, DISPLAY MOTION & COLOR FIDELITY STANDARDS, AND CHASSIS DURABILITY CRITERIA.** Marketed heavily as an enticing sub-$700 gateway into 16-inch gaming and local compute, but crippled by notorious design oversights:
+  1. **Infamous Hall Effect Lid-Close Sensor Heat Degradation ("Black Screen Sleep Loop"):** One of the most widespread hardware complaints across the r/HPVictus community and HP technical forums. HP engineered the magnetic Hall effect lid sensor on a secondary ribbon-cable daughterboard located immediately adjacent to the right-side CPU/GPU exhaust heatsink fins. Under sustained gaming or compute loads where internal temperatures reach 80°C–90°C, repeated thermal cycling cooks the Hall sensor IC. Once damaged, the sensor erroneously signals the BIOS and OS that the display lid is closed—plunging the internal screen into a permanent black screen or infinite sleep loop upon booting! Affected users worldwide are forced to either disassemble the casing and physically detach the Hall sensor ribbon cable (permanently sacrificing lid-close sleep behavior) or pay out-of-pocket for costly motherboard/daughterboard repairs.
+  2. **Severe Screen Wobble & Loose Center Hinge Spine:** Unlike laptops utilizing wide dual-anchor hinges or metal-reinforced barrel hinges, the Victus 16 anchors its massive 16.1-inch lid onto a single, centrally concentrated hinge bracket. Because the hinge lacks sufficient rotational damping and structural torsion resistance, any desk movement, room fan breeze, or normal typing creates pronounced, distracting screen oscillations ("screen wobble") that strains eyes during long coding, gaming, or writing sessions.
+  3. **Hollow Plastic Chassis & Pronounced Keyboard Deck Flex:** To cut weight and cost on a large 16.1-inch form factor, HP constructed the chassis entirely from lightweight, unreinforced PC-ABS plastic without an internal magnesium or aluminum sub-frame. Pressing moderately on the keyboard center or palmrest causes noticeable downward flexing, creating a spongy typing feel and causing creaking noises along the bottom perimeter seams over time.
+  4. **Dull 250-Nit 45% NTSC Display with Sluggish 25ms Response Time:** Base holiday doorbuster SKUs feature a sub-par 16.1-inch 144Hz IPS panel with only **250 nits brightness** and anemic **~62.5% sRGB (45% NTSC)** color gamut. In brightly lit rooms, reflections easily overwhelm the screen, while colors appear muted and washed out. Furthermore, slow **25ms grey-to-grey pixel response times** cause visible smearing and ghost trails during fast-paced competitive gameplay or high-framerate video playback.
+  5. **Bulky Proprietary 200W/230W AC Brick & Inadequate USB-C Power Delivery:** The laptop requires HP's hefty 200W–230W proprietary barrel charger for full performance. While the machine includes a USB-C port, it is restricted to 100W USB-PD charging, which cannot power the discrete GPU and H-series processor simultaneously away from AC mains without depleting the battery or incurring severe clock throttling.
+  6. **Superior Actively Tracked Alternatives in Our Suite:**
+     * **Acer Nitro V 15 (#01 at $649.99 / ~৳87,749 landed):** Intel Core i7-13620H (10C/16T), un-throttled **75W TGP NVIDIA GeForce RTX 4060 (8GB GDDR6 dedicated, Ada Lovelace, DLSS 3)**, dual-fan quad-exhaust cooling, dual un-soldered DDR5 SODIMM slots, dual full-length M.2 2280 Gen 4 SSD bays, Thunderbolt 4, and stable dual-hinge construction with zero Hall sensor heat flaws!
+     * **ASUS TUF Gaming A15 (#02 at $679.99 / ~৳91,799 landed):** AMD Ryzen 5/7 paired with full-wattage **140W TGP NVIDIA GeForce RTX 4060 (8GB VRAM)**, dual-fan cooling with 5 heat pipes, MIL-STD-810H military-grade structural chassis rigidity, dual un-soldered DDR5 SODIMM slots upgradeable to 64GB, massive **90Wh battery**, and full 240W power brick with zero screen wobble!
+     * **Lenovo LOQ 15 (#07 at $699.99 / ~৳94,499 landed):** AMD Ryzen 7 7435HS, **115W TGP NVIDIA GeForce RTX 4060 (8GB VRAM)** with MUX switch, 100% sRGB 300-nit IPS display, dual-fan cooling, dual SODIMM slots, robust dual hinges, and proven thermal reliability!
+     * **Dell Precision 3581 Workstation (#05 at $619.00 / ~৳83,565 landed):** Intel Core i5-13600H (12C/16T, 45W), ISV-certified NVIDIA RTX A500 GPU, 2× SODIMM DDR5, dual Thunderbolt 4 ports, and 100-Day Direct Dell Warranty!
+     * **Dell Latitude 7440 Touch (#21 at $403.73 / ~৳54,504 landed):** Reliable sub-৳55k productivity with 13th Gen 10-core processing, 16:10 FHD+ Touch, and ultralight magnesium chassis!
+
+---
+
+<sub>The Master Directory of All Checked Laptop Deals is maintained and verified continuously with manufacturer-grade technical telemetry by the Black Friday Deal Tracker (56 active serialized models + 125 archived/disqualified listings = 181 total audited).</sub>
 </div>
