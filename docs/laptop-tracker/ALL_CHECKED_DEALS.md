@@ -2,9 +2,9 @@
 ### Complete Exhaustive Telemetry, OEM Hardware Configurations, Pricing History, and Curatorial Verdicts
 
 [![Status](https://img.shields.io/badge/Directory-Active%20Archive-brightgreen?style=for-the-badge&logo=github)](https://github.com/Jabir-A-H/black-friday-deals)
-[![Total Audited](https://img.shields.io/badge/Total%20Audited-182%20Listings-blue?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
-[![Active Curated](https://img.shields.io/badge/Active%20Tracked-56%20Models-success?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
-[![Archived / Filtered](https://img.shields.io/badge/Archived%20%2F%20Filtered-126%20Listings-lightgrey?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
+[![Total Audited](https://img.shields.io/badge/Total%20Audited-186%20Listings-blue?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
+[![Active Curated](https://img.shields.io/badge/Active%20Tracked-59%20Models-success?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
+[![Archived / Filtered](https://img.shields.io/badge/Archived%20%2F%20Filtered-127%20Listings-lightgrey?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
 [![Back to Dashboard](https://img.shields.io/badge/%E2%86%90%20Back%20To-Main%20Dashboard-purple?style=for-the-badge)](../../README.md)
 
 **This comprehensive directory records every single laptop deal inspected, benchmarked, monitored, or archived across US retail and certified refurbished channels for the Black Friday Deal Tracker.**  
@@ -18,7 +18,7 @@
 * **[🥇 Tier 1: High Budget ($450 – $550 USD)](#-tier-1-high-budget-450--550-usd)** — RTX 4050/3050 GPUs, 10-core 12th/13th Gen, 32GB RAM
 * **[🥈 Tier 2: Mid Budget ($350 – $450 USD)](#-tier-2-mid-budget-350--450-usd)** — 16:10 Touchscreens, 360° convertibles, dual SODIMM workhorses, 12th Gen ThinkPads
 * **[🥉 Tier 3: Value Under $350 USD ($179 – $349 USD)](#-tier-3-value--convertibles-under-350-usd-179--349-usd)** — Sub-৳45k sweet spot, dual SODIMM 2-in-1s, ISV Quadro workstations
-* **[📦 Historical Archives & Disqualified Listings (#A1 – #A126)](#-historical-archives--disqualified-listings)** — Sold-out models, superseded configs, and throttled hardware warnings
+* **[📦 Historical Archives & Disqualified Listings (#A1 – #A127)](#-historical-archives--disqualified-listings)** — Sold-out models, superseded configs, and throttled hardware warnings
 
 ---
 
@@ -32,7 +32,7 @@
 | **Retailer / Channel** | **Walmart Direct / Best Buy** |
 | **Pricing Breakdown** | **$649.99 USD** *(MSRP: $999.99 • Lowest Seen: $599.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳83,199 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳87,749 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `OUT_OF_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel Raptor Lake-H Core i7-13620H (10 Cores / 16 Threads: 6 Performance Cores up to 4.90 GHz + 4 Efficient Cores up to 3.60 GHz, 24MB Intel Smart Cache, 45W Base TDP / 115W Turbo Power) |
 | **Graphics Subsystem (GPU & eGPU)** | NVIDIA GeForce RTX 4060 Laptop GPU (8GB GDDR6 dedicated, 3,072 CUDA Cores, 128-bit memory bus, 75W TGP with Dynamic Boost, Ada Lovelace AD107, DLSS 3 Frame Generation, 144Hz G-SYNC external) |
 | **Memory Architecture (RAM)** | 16GB DDR5-5200 MHz in dual-channel • 2× un-soldered SODIMM slots (both upgradeable up to 32GB/64GB total) |
@@ -46,7 +46,7 @@
 | **Webcam, Audio & Biometrics** | 720p HD webcam with temporal noise reduction (TNR) • Dual digital array microphones with Acer PurifiedVoice AI noise reduction • Discrete TPM 2.0 security chip • Kensington lock slot • DTS:X Ultra dual stereo speakers |
 
 > **🔍 Curatorial Audit & Engineering Verdict:**  
-> The ultimate budget stretcher. Slashing $350 off MSRP to hit $649 unlocks a true RTX 4060 with 8GB VRAM (allowing unquantized 8B LLMs, 1080p Ultra gaming with full Ray Tracing/DLSS 3, and 16-thread Core i7 compute). Dual un-soldered DDR5 slots. Full cooling beats 45W throttled models.
+> Post-Cyber Week Walmart 1P update: $649.99 1P RTX 4060 doorbuster depleted on Walmart Direct (Ryzen 7 RTX 4060 at $869.99 also OOS; 3rd-party marketplace markups excluded). Nitro V RTX 4050/5050 configurations active in the $649–$699 range. Retained on restock watch for 8GB RTX 4060 (75W TGP, dual DDR5 SODIMM, dual M.2 Gen 4, Thunderbolt 4).
 
 ---
 
@@ -58,7 +58,7 @@
 | **Retailer / Channel** | **Walmart** |
 | **Pricing Breakdown** | **$649.00 USD** *(MSRP: $999.00 • Lowest Seen: $649.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳83,072 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳87,615 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Apple M2 Silicon (8-Core CPU: 4 Avalanche Performance Cores up to 3.49 GHz + 4 Blizzard Efficiency Cores up to 2.42 GHz, 16-Core Neural Engine @ 15.8 TOPS, 100 GB/s unified memory bandwidth) |
 | **Graphics Subsystem (GPU & eGPU)** | Apple M2 8-Core / 10-Core Integrated GPU (Metal 3 hardware acceleration, ProRes & ProRes RAW hardware decode/encode engines, 8K H.264/HEVC decode, supports 1 external display up to 6K @ 60Hz) |
 | **Memory Architecture (RAM)** | 8GB / 16GB Unified Memory (LPDDR5-6400 MHz, 100 GB/s bandwidth) • 100% On-Package Soldered (Non-upgradeable post-purchase; verify 16GB model for heavier multitasking) |
@@ -84,7 +84,7 @@
 | **Retailer / Channel** | **Dell Refurbished (DFS)** |
 | **Pricing Breakdown** | **$579.00 USD** *(MSRP: $969.00 • Lowest Seen: $579.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳74,112 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳78,165 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 13th Gen Raptor Lake-U Core i7-1365U vPro (10 Cores / 12 Threads: 2 Performance Cores up to 5.20 GHz Turbo + 8 Efficient Cores up to 3.90 GHz, 12MB Intel Smart Cache, 15W Base TDP / 55W Maximum Turbo Power, Intel vPro Enterprise management) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics (96 Execution Units / 768 ALUs, up to 1.30 GHz graphics frequency, DirectX 12.1, OpenGL 4.6, OpenCL 3.0, QuickSync Video hardware AV1/HEVC decode, supports 3 external 4K displays) |
 | **Memory Architecture (RAM)** | 32GB LPDDR5-4800 MHz dual-channel memory • 100% On-Board Soldered (Apex executive tier: pre-configured at maximum capacity, perfectly future-proofed for VMs, heavy IDEs, and local AI workflows) |
@@ -110,7 +110,7 @@
 | **Retailer / Channel** | **Acer Recertified Direct (acerrecertified.com)** |
 | **Pricing Breakdown** | **$577.88 USD** *(MSRP: $999.99 • Lowest Seen: $577.88)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳73,969 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳78,014 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel Core Ultra 5 125H / Ultra 7 155H (Meteor Lake, 14 Cores / 18 Threads: 4 P-cores up to 4.50 GHz + 8 E-cores up to 3.60 GHz + 2 Low Power E-cores, 18MB Cache, 28W Base / 115W Turbo, Intel AI Boost NPU engine for on-device AI tasks) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Arc Graphics (7 Xe-Cores / 112 Vector Engines or 8 Xe-Cores / 128 Vector Engines, up to 2.25 GHz, hardware Ray Tracing units, Intel XeSS AI upscaling, hardware AV1 encode/decode, DirectX 12 Ultimate) |
 | **Memory Architecture (RAM)** | 16GB LPDDR5x-6400 MHz ultra-high-speed dual-channel memory • 100% Soldered (Optimized for maximum iGPU Arc memory bandwidth and low latency AI inference) |
@@ -136,7 +136,7 @@
 | **Retailer / Channel** | **Dell Refurbished (DFS)** |
 | **Pricing Breakdown** | **$619.00 USD** *(MSRP: $1039.00 • Lowest Seen: $619.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳79,232 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳83,565 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 13th Gen Raptor Lake-H Core i5-13600H (12 Cores / 16 Threads: 4 Performance Cores up to 4.80 GHz Turbo + 8 Efficient Cores up to 3.60 GHz, 18MB Intel Smart Cache, 45W Base TDP / 115W Maximum Turbo Power, heavy-duty sustained multi-threading) |
 | **Graphics Subsystem (GPU & eGPU)** | NVIDIA RTX A500 Laptop GPU (4GB GDDR6 dedicated VRAM, 2,048 CUDA Cores, 64 3rd-Gen Tensor Cores for AI matrix acceleration, 16 2nd-Gen Ray Tracing Cores, 64-bit bus, ~112 GB/s bandwidth, 35W–50W TGP, Ampere GA107, ISV-Certified Enterprise Studio Drivers for SolidWorks/AutoCAD/CATIA/PTC Creo, full Dual Thunderbolt 4 eGPU support) |
 | **Memory Architecture (RAM)** | 16GB DDR5-5200 MHz dual-channel memory • 2× un-soldered SODIMM slots (both upgradeable up to 64GB DDR5-5200 with 2× 32GB modules; non-soldered commercial architecture) |
@@ -162,7 +162,7 @@
 | **Retailer / Channel** | **Best Buy / Walmart** |
 | **Pricing Breakdown** | **$679.99 USD** *(MSRP: $1099.99 • Lowest Seen: $679.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳87,039 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳91,799 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | AMD Ryzen 5 7535HS (6 Cores / 12 Threads, 3.3 GHz base, up to 4.55 GHz Boost, Zen 3+, 16MB L3 Cache, 35W–54W TDP) OR AMD Ryzen 7 7435HS (8 Cores / 16 Threads, up to 4.5 GHz, 16MB Cache) |
 | **Graphics Subsystem (GPU & eGPU)** | NVIDIA GeForce RTX 4060 Laptop GPU (8GB GDDR6 dedicated, 3,072 CUDA Cores, 128-bit bus, Full-wattage 140W Maximum TGP with Dynamic Boost, MUX Switch with NVIDIA Advanced Optimus, Ada Lovelace AD107, DLSS 3 Frame Generation) |
 | **Memory Architecture (RAM)** | 16GB DDR5-4800 MHz dual-channel memory • 2× un-soldered SODIMM slots (both upgradeable up to 64GB DDR5) |
@@ -188,7 +188,7 @@
 | **Retailer / Channel** | **Best Buy / Walmart** |
 | **Pricing Breakdown** | **$749.99 USD** *(MSRP: $999.99 • Lowest Seen: $699.99 • Cyber Monday Wave)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳95,999 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳101,249 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | AMD Ryzen 7 7435HS (8 Cores / 16 Threads, 3.10 GHz base clock, up to 4.50 GHz Max Boost, Zen 3+ architecture, 16MB L3 Cache, 35W–54W TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | NVIDIA GeForce RTX 4060 Laptop GPU (8GB GDDR6 dedicated, 3,072 CUDA Cores, 128-bit bus, 115W TGP with Dynamic Boost, MUX Switch + NVIDIA Advanced Optimus, Ada Lovelace AD107, DLSS 3 Frame Gen) |
 | **Memory Architecture (RAM)** | 16GB DDR5-4800 MHz dual-channel memory • 2× un-soldered SODIMM slots (upgradeable up to 32GB/64GB total) |
@@ -214,7 +214,7 @@
 | **Retailer / Channel** | **Best Buy** |
 | **Pricing Breakdown** | **$649.99 USD** *(MSRP: $999.99 • Lowest Seen: $599.99 • Cyber Monday Wave)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳83,199 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳87,749 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel Core Ultra 5 125U / Ultra 7 155U (Meteor Lake, 12 Cores / 14 Threads: 2 P-cores up to 4.30/4.80 GHz + 8 E-cores up to 3.60/3.80 GHz + 2 LPE-cores, 12MB Cache, 15W Base / 57W Turbo, Intel AI Boost NPU) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Graphics / Intel Arc Graphics (4 Xe-cores or 7 Xe-cores, DirectX 12 Ultimate, AV1 hardware decode, supports 3 external 4K displays) |
 | **Memory Architecture (RAM)** | 16GB LPDDR5x-7467 MHz ultra-fast dual-channel memory • 100% Soldered (Ultra-high frequency for responsive multitasking and NPU data handling) |
@@ -240,7 +240,7 @@
 | **Retailer / Channel** | **Dell Refurbished (DFS)** |
 | **Pricing Breakdown** | **$599.00 USD** *(MSRP: $899.00 • Lowest Seen: $539.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳76,672 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳80,865 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 13th Gen Raptor Lake-U Core i7-1365U vPro (10 Cores / 12 Threads: 2 Performance Cores up to 5.20 GHz Turbo + 8 Efficient Cores up to 3.90 GHz, 12MB Intel Smart Cache, 15W Base / 55W Turbo, Intel vPro Enterprise) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics (96 Execution Units, up to 1.30 GHz graphics frequency, DirectX 12.1, OpenGL 4.6, QuickSync Video, supports 3 external 4K displays) |
 | **Memory Architecture (RAM)** | 16GB LPDDR5-4800 MHz dual-channel memory • 100% On-Board Soldered (Meets the 16GB non-negotiable operational baseline) |
@@ -266,7 +266,7 @@
 | **Retailer / Channel** | **Best Buy** |
 | **Pricing Breakdown** | **$649.99 USD** *(MSRP: $999.99 • Lowest Seen: $649.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳83,199 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳87,749 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel Meteor Lake Core Ultra (Intel Core Ultra 5 226V (8 Cores: 4 Lion Cove P-cores + 4 Skymont E-cores, up to 4.5 GHz, Lunar Lake with 40+ TOPS NPU)) with Intel AI Boost NPU engine (15W–28W Base / up to 115W Turbo) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Arc Graphics 130V (Xe2 architecture with direct Ray Tracing & XMX AI engines) • External eGPU: Supported (Thunderbolt 4 40Gbps eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -294,7 +294,7 @@
 | **Retailer / Channel** | **Walmart** |
 | **Pricing Breakdown** | **$499.00 USD** *(MSRP: $699.99 • Lowest Seen: $499.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳63,872 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳67,365 BDT** |
-| **Stock & Verification** | `OUT_OF_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `OUT_OF_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | AMD Ryzen 5 8645HS (6 Cores / 12 Threads, 4.30 GHz base, up to 5.0 GHz Max Boost, Zen 4 architecture on 4nm TSMC process, 16MB L3 Cache, 45W Base TDP, built-in AMD Ryzen AI NPU up to 16 TOPS) |
 | **Graphics Subsystem (GPU & eGPU)** | NVIDIA GeForce RTX 4050 Laptop GPU (6GB GDDR6 dedicated, 2,560 CUDA Cores, 96-bit bus, 75W TGP with Dynamic Boost, Ada Lovelace AD107, DLSS 3 Frame Generation, 144Hz external G-SYNC) + AMD Radeon 760M iGPU |
 | **Memory Architecture (RAM)** | 8GB / 16GB DDR5-5600 MHz high-speed memory • 2× un-soldered SODIMM slots (both upgradeable up to 32GB/64GB total DDR5) |
@@ -320,7 +320,7 @@
 | **Retailer / Channel** | **Woot (An Amazon Company)** |
 | **Pricing Breakdown** | **$539.99 USD** *(MSRP: $1499.00 • Lowest Seen: $539.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳69,119 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳72,899 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 12th Gen Alder Lake (Intel Core i7-1265U (10 Cores / 12 Threads, up to 4.8 GHz vPro, 12th Gen), Intel Smart Cache, 15W Base / 55W Turbo Power) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Supported (Thunderbolt 4 40Gbps eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -346,7 +346,7 @@
 | **Retailer / Channel** | **Walmart** |
 | **Pricing Breakdown** | **$479.00 USD** *(MSRP: $699.99 • Lowest Seen: $449.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳61,312 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳64,665 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel Core i5 (H-Series) (Official OEM Platform Architecture) |
 | **Graphics Subsystem (GPU & eGPU)** | NVIDIA GeForce RTX 3050 Laptop GPU (6GB GDDR6 dedicated, 2048 CUDA cores, 45W TGP with Dynamic Boost) • External eGPU: Not Supported (Standard USB-C 3.2 data/DP only, no PCIe tunneling) |
 | **Memory Architecture (RAM)** | 16GB/32GB DDR4 or DDR5 • 2× un-soldered SODIMM slots (upgradeable up to 64GB total dual-channel) |
@@ -372,7 +372,7 @@
 | **Retailer / Channel** | **Walmart** |
 | **Pricing Breakdown** | **$499.00 USD** *(MSRP: $649.99 • Lowest Seen: $499.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳63,872 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳67,365 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 13th Gen Raptor Lake (Intel Core i7-1355U (10 Cores / 12 Threads, up to 5.0 GHz), Intel Smart Cache, 15W–45W configurable TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Not Supported (Standard USB-C 3.2 data/DP only, no PCIe tunneling) |
 | **Memory Architecture (RAM)** | 16GB/32GB DDR4 or DDR5 • 2× un-soldered SODIMM slots (upgradeable up to 64GB total dual-channel) |
@@ -398,7 +398,7 @@
 | **Retailer / Channel** | **Best Buy** |
 | **Pricing Breakdown** | **$499.99 USD** *(MSRP: $899.99 • Lowest Seen: $499.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳63,999 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳67,499 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 13th Gen Raptor Lake (Intel Core i5-1335U (10 Cores / 12 Threads, up to 4.6 GHz), Intel Smart Cache, 15W–45W configurable TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Not Supported (Standard USB-C 3.2 data/DP only, no PCIe tunneling) |
 | **Memory Architecture (RAM)** | 16GB/32GB DDR4 or DDR5 • 2× un-soldered SODIMM slots (upgradeable up to 64GB total dual-channel) |
@@ -424,7 +424,7 @@
 | **Retailer / Channel** | **Acer Recertified Direct (acerrecertified.com)** |
 | **Pricing Breakdown** | **$473.10 USD** *(MSRP: $599.99 • Lowest Seen: $449.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳60,557 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳63,868 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | AMD Ryzen 5 7520U (4 Cores / 8 Threads) (Official OEM Platform Architecture) |
 | **Graphics Subsystem (GPU & eGPU)** | AMD Radeon 610M Graphics • External eGPU: Not Supported (Standard USB-C 3.2 data/DP only, no PCIe tunneling) |
 | **Memory Architecture (RAM)** | 16GB/32GB DDR4 or DDR5 • 2× un-soldered SODIMM slots (upgradeable up to 64GB total dual-channel) |
@@ -452,7 +452,7 @@
 | **Retailer / Channel** | **Woot (An Amazon Company)** |
 | **Pricing Breakdown** | **$379.00 USD** *(MSRP: $1399.00 • Lowest Seen: $379.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳48,512 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳51,165 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 12th Gen Alder Lake (Intel Core i7-1265U (10 Cores / 12 Threads, up to 4.8 GHz vPro, 12th Gen), Intel Smart Cache, 15W Base / 55W Turbo Power) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Supported (Thunderbolt 4 40Gbps eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -478,7 +478,7 @@
 | **Retailer / Channel** | **Woot (An Amazon Company)** |
 | **Pricing Breakdown** | **$439.99 USD** *(MSRP: $1299.99 • Lowest Seen: $439.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳56,319 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳59,399 BDT** |
-| **Stock & Verification** | `OUT_OF_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `OUT_OF_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 11th Gen Tiger Lake (Intel Core i7-1185G7 (4 Cores / 8 Threads, up to 4.8 GHz vPro), 10nm SuperFin, 12W–28W configurable TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics 96EU • External eGPU: Supported (Thunderbolt 3/4 40Gbps eGPU ready) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -504,7 +504,7 @@
 | **Retailer / Channel** | **Best Buy / Dell / Walmart** |
 | **Pricing Breakdown** | **$449.99 USD** *(MSRP: $599.99 • Lowest Seen: $379.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳57,599 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳60,749 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 13th Gen Raptor Lake (Intel Core i5-1235U / i5-1334U (10 Cores / 12 Threads), Intel Smart Cache, 15W–45W configurable TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Not Supported (Standard USB-C 3.2 data/DP only, no PCIe tunneling) |
 | **Memory Architecture (RAM)** | 16GB/32GB DDR4 or DDR5 • 2× un-soldered SODIMM slots (upgradeable up to 64GB total dual-channel) |
@@ -530,7 +530,7 @@
 | **Retailer / Channel** | **Woot (An Amazon Company)** |
 | **Pricing Breakdown** | **$449.99 USD** *(MSRP: $1599.00 • Lowest Seen: $449.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳57,599 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳60,749 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 12th Gen Alder Lake (Intel Core i7-1265U (10 Cores / 12 Threads, up to 4.8 GHz vPro, 12th Gen), Intel Smart Cache, 15W Base / 55W Turbo Power) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Supported (Thunderbolt 4 40Gbps eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -556,7 +556,7 @@
 | **Retailer / Channel** | **Dell Refurbished (DFS)** |
 | **Pricing Breakdown** | **$409.00 USD** *(MSRP: $719.00 • Lowest Seen: $429.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳52,352 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳55,215 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 12th Gen Alder Lake (Intel Core i5-1235U (10 Cores / 12 Threads, 3.30 GHz, 12th Gen), Intel Smart Cache, 15W Base / 55W Turbo Power) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Supported (Thunderbolt 3/4 40Gbps eGPU ready) |
 | **Memory Architecture (RAM)** | 16GB/32GB DDR4 or DDR5 • 2× un-soldered SODIMM slots (upgradeable up to 64GB total dual-channel) |
@@ -608,7 +608,7 @@
 | **Retailer / Channel** | **Best Buy** |
 | **Pricing Breakdown** | **$429.99 USD** *(MSRP: $729.99 • Lowest Seen: $429.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳55,039 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳58,049 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 12th Gen Alder Lake (Intel Core 5 120U (10 Cores / 12 Threads, up to 5.0 GHz), Intel Smart Cache, 15W Base / 55W Turbo Power) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Graphics • External eGPU: Not Supported (Standard USB-C 3.2 data/DP only, no PCIe tunneling) |
 | **Memory Architecture (RAM)** | 16GB/32GB DDR4 or DDR5 • 2× un-soldered SODIMM slots (upgradeable up to 64GB total dual-channel) |
@@ -634,7 +634,7 @@
 | **Retailer / Channel** | **Walmart Direct / Authorized Refurbished** |
 | **Pricing Breakdown** | **$339.99 USD** *(MSRP: $899.99 • Lowest Seen: $369.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳43,519 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳45,899 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | AMD Ryzen 5 7530U / Ryzen 7 5700U (up to 8 Cores / 16 Threads) (Official OEM Platform Architecture) |
 | **Graphics Subsystem (GPU & eGPU)** | AMD Radeon Graphics • External eGPU: Not Supported (Standard USB-C 3.2 data/DP only, no PCIe tunneling) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -660,7 +660,7 @@
 | **Retailer / Channel** | **Lenovo US Outlet / Authorized Refurbished Direct** |
 | **Pricing Breakdown** | **$328.99 USD** *(MSRP: $1,799.00 • Lowest Seen: $328.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳42,111 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳44,414 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 11th Gen Tiger Lake Core i5-1135G7 / i7-1185G7 vPro (4 Cores / 8 Threads, up to 4.80 GHz Turbo, 12MB Cache, 12W–28W configurable TDP, Intel Evo platform certified) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics (96 Execution Units / 768 ALUs @ 1.35 GHz, DirectX 12.1, OpenGL 4.6, dual Thunderbolt 4 eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB LPDDR4x-4266 MHz dual-channel memory • 100% Soldered (High-frequency executive memory architecture) |
@@ -686,7 +686,7 @@
 | **Retailer / Channel** | **Dell Refurbished (DFS Direct) / Dell Outlet** |
 | **Pricing Breakdown** | **$429.00 USD** *(MSRP: $849.99 • Lowest Seen: $349.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳54,912 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳57,915 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 13th Gen Raptor Lake (Intel Core i5-1335U (10 Cores / 12 Threads, up to 4.6 GHz, 13th Gen) / AMD Ryzen 5 7530U, Intel Smart Cache, 15W–45W configurable TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics / AMD Radeon Graphics • External eGPU: Not Supported (Standard USB-C 3.2 data/DP only, no PCIe tunneling) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -712,7 +712,7 @@
 | **Retailer / Channel** | **Dell Refurbished (DFS)** |
 | **Pricing Breakdown** | **$365.00 USD** *(MSRP: $1499.00 • Lowest Seen: $325.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳46,720 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳49,275 BDT** |
-| **Stock & Verification** | `OUT_OF_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `OUT_OF_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 11th Gen Tiger Lake (Intel Core i7-1185G7 (4 Cores / 8 Threads), 10nm SuperFin, 12W–28W configurable TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Supported (Thunderbolt 3/4 40Gbps eGPU ready) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -738,7 +738,7 @@
 | **Retailer / Channel** | **B&H Photo Video Used / HP Business Outlet** |
 | **Pricing Breakdown** | **$269.99 USD** *(MSRP: $1399.00 • Lowest Seen: $349.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳34,559 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳36,449 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 11th Gen Tiger Lake (Intel Core i7-1185G7 (4 Cores / 8 Threads, up to 4.8 GHz), 10nm SuperFin, 12W–28W configurable TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Supported (Thunderbolt 3/4 40Gbps eGPU ready) |
 | **Memory Architecture (RAM)** | 16GB/32GB DDR4 or DDR5 • 2× un-soldered SODIMM slots (upgradeable up to 64GB total dual-channel) |
@@ -764,7 +764,7 @@
 | **Retailer / Channel** | **Woot (An Amazon Company)** |
 | **Pricing Breakdown** | **$439.99 USD** *(MSRP: $1499.00 • Lowest Seen: $439.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳56,319 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳59,399 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 12th Gen Alder Lake (Intel Core i5-1245U (10 Cores / 12 Threads, up to 4.4 GHz vPro, 12th Gen), Intel Smart Cache, 15W Base / 55W Turbo Power) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Supported (Thunderbolt 4 40Gbps eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -790,7 +790,7 @@
 | **Retailer / Channel** | **Lenovo US Outlet / Authorized Refurbished Direct** |
 | **Pricing Breakdown** | **$369.00 USD** *(MSRP: $1349.00 • Lowest Seen: $359.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳47,232 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳49,815 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 12th Gen Alder Lake-U Core i5-1245U vPro (10 Cores / 12 Threads: 2 P-cores up to 4.40 GHz + 8 E-cores up to 3.30 GHz, 12MB Cache, 15W Base / 55W Turbo) OR AMD Ryzen 5 PRO 6650U (6 Cores / 12 Threads Zen 3+, 2.9 GHz base, 4.5 GHz Boost, 16MB L3 Cache, 15W–28W) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics (80 Execution Units) OR AMD Radeon 660M (RDNA 2 architecture, 6 Compute Units @ 1.9 GHz, DirectX 12 Ultimate, hardware AV1 decode) • Full Thunderbolt 4 / USB4 eGPU ready |
 | **Memory Architecture (RAM)** | Intel: 8GB or 16GB DDR4-3200 soldered + 1× open un-soldered DDR4 SODIMM slot (upgradeable up to 40GB or 48GB total DDR4) • AMD: 16GB/32GB LPDDR5-6400 soldered dual-channel |
@@ -816,7 +816,7 @@
 | **Retailer / Channel** | **Lenovo US Outlet / Authorized Refurbished Direct** |
 | **Pricing Breakdown** | **$339.00 USD** *(MSRP: $1299.00 • Lowest Seen: $339.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳43,392 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳45,765 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 12th Gen Alder Lake-U Core i5-1245U vPro (10 Cores / 12 Threads: 2 P-cores up to 4.40 GHz + 8 E-cores up to 3.30 GHz, 12MB Cache, 15W Base / 55W Turbo) OR AMD Ryzen 7 PRO 5875U (8 Cores / 16 Threads Zen 3, 2.0 GHz base, up to 4.5 GHz Boost, 16MB L3 Cache, 15W TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics (80EU / 96EU) OR AMD Radeon Vega 8 Graphics (8 Compute Units @ 2.0 GHz, DirectX 12) • eGPU ready via Thunderbolt 4 on Intel SKU |
 | **Memory Architecture (RAM)** | 16GB DDR4-3200 (Intel) or 16GB LPDDR4x-4266 (AMD) dual-channel memory • 100% Soldered (Meets non-negotiable 16GB convertible baseline protocol) |
@@ -842,7 +842,7 @@
 | **Retailer / Channel** | **Dell Refurbished (DFS Direct) / Dell Outlet** |
 | **Pricing Breakdown** | **$369.00 USD** *(MSRP: $1449.00 • Lowest Seen: $359.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳47,232 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳49,815 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 12th Gen Alder Lake-U Core i5-1245U vPro (10 Cores / 12 Threads: 2 Performance Cores up to 4.40 GHz Turbo + 8 Efficient Cores up to 3.30 GHz, 12MB Cache, 15W Base / 55W Turbo, Intel vPro Enterprise management) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics (96 Execution Units, up to 1.20 GHz, DirectX 12.1, OpenGL 4.6, QuickSync Video hardware AV1 decode, Dual Thunderbolt 4 40Gbps eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB LPDDR4x-4266 MHz dual-channel memory • 100% On-Board Soldered (Meets the 16GB non-negotiable convertible protocol for reliable multitasking) |
@@ -868,7 +868,7 @@
 | **Retailer / Channel** | **Lenovo US Outlet / Authorized Refurbished Direct** |
 | **Pricing Breakdown** | **$359.00 USD** *(MSRP: $1399.00 • Lowest Seen: $349.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳45,952 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳48,465 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | AMD Ryzen 7 PRO 5850U (8 Cores / 16 Threads, 1.9 GHz base, up to 4.4 GHz Max Boost, Zen 3 architecture, 16MB L3 Cache, 15W Base TDP / 25W cTDP, AMD PRO Security & Manageability) OR Intel Core i7-1165G7 (4C/8T up to 4.7 GHz) |
 | **Graphics Subsystem (GPU & eGPU)** | AMD Radeon Vega 8 Graphics (8 Compute Units, 2000 MHz) OR NVIDIA Quadro T500 4GB GDDR6 dedicated GPU (896 CUDA Cores, 64-bit, 18W–25W TGP, ISV-Certified Enterprise Drivers for SolidWorks/AutoCAD/CATIA/Revit) |
 | **Memory Architecture (RAM)** | 16GB DDR4-3200 MHz memory (16GB soldered or 8GB soldered + 8GB SODIMM) • 1× open un-soldered DDR4 SODIMM slot (upgradeable up to 40GB–48GB total; non-negotiable repairability) |
@@ -894,7 +894,7 @@
 | **Retailer / Channel** | **Authorized Certified Refurbished** |
 | **Pricing Breakdown** | **$364.28 USD** *(MSRP: $1449.00 • Lowest Seen: $369.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳46,628 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳49,178 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | AMD Ryzen 5 PRO 6650U (Zen 3+ on TSMC 6nm, 6 Cores / 12 Threads, 2.90 GHz base, up to 4.50 GHz Boost, 16MB L3 Cache, 15W–28W cTDP) OR Intel 12th Gen Alder Lake-U Core i5-1245U vPro (10 Cores / 12 Threads up to 4.40 GHz) |
 | **Graphics Subsystem (GPU & eGPU)** | AMD Radeon 660M RDNA 2 Graphics (6 Compute Units / 384 Shaders, 1.9 GHz clock, DirectX 12 Ultimate, Ray Tracing capable) OR Intel Iris Xe Graphics (96EU) • Full 40Gbps Dual USB4 / Thunderbolt 4 eGPU support |
 | **Memory Architecture (RAM)** | 16GB LPDDR5-6400 MHz ultra-fast dual-channel memory • 100% Soldered (Ultra-low power draw, maximum memory bandwidth for RDNA 2 graphics architecture) |
@@ -912,9 +912,61 @@
 
 ---
 
+### #57: [Dell Precision 3480 14.0" Mobile Workstation - Intel Core i7-1355U - 16GB RAM - 256GB SSD - Dual TB4](https://www.dellrefurbished.com/workstations?model_f[]=Precision%203480)
+
+| Component Subsystem | Official OEM Specification & Telemetry Breakdown |
+| :--- | :--- |
+| **Tracking ID & SKU** | `dell-precision-3480-dfs` • **SKU:** `Precision-3480-CYBER3480` |
+| **Retailer / Channel** | **Dell Refurbished (DFS)** |
+| **Pricing Breakdown** | **$377.00 USD** *(MSRP: $1,399.00 • Coupon `CYBER3480` 55% Off + Free Shipping)* |
+| **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳48,256 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳50,895 BDT** |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
+| **Processor & Silicon Architecture (CPU)** | Intel 13th Gen Raptor Lake-U Core i7-1355U (10 Cores / 12 Threads: 2 Performance Cores up to 5.00 GHz Turbo + 8 Efficient Cores up to 3.70 GHz, 12MB Intel Smart Cache, 15W Base TDP / 55W Max Turbo) |
+| **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics (96 Execution Units, DirectX 12.1, QuickSync AV1/HEVC decode; optional RTX A500 4GB variants on select builds) • **Dual Thunderbolt 4 (40Gbps, full eGPU ready with 4 PCIe lanes)** |
+| **Memory Architecture (RAM)** | 16GB DDR4/DDR5 dual-channel memory • **2× un-soldered SODIMM slots** (both slots upgradeable up to 64GB total) |
+| **Storage Subsystem (SSD/HDD)** | 256GB PCIe Gen 4 x4 NVMe M.2 2280 SSD • User-upgradeable M.2 2280 PCIe Gen 4 slot |
+| **Display Panel & Visuals** | 14.0" 16:9 Full HD (1920x1080) IPS Anti-glare display, 250–400 nits depending on build |
+| **I/O Connectivity & Bus Speeds** | 2× Thunderbolt 4 / USB4 (40Gbps, Power Delivery, DisplayPort 1.4); 2× USB 3.2 Gen 1 Type-A; 1× HDMI 2.0; 1× RJ-45 Gigabit Ethernet; 1× 3.5mm audio jack |
+| **Card Reader & Expandability** | MicroSD card reader (select configs) + RJ-45 LAN |
+| **Battery, Power & Thermals** | 3-cell 54Wh Lithium-Ion battery with ExpressCharge • 65W/100W USB Type-C AC Adapter |
+| **Chassis, Materials & Durability** | Carbon-fiber reinforced commercial Precision workstation chassis • Weight: ~1.39 kg (3.06 lbs) • MIL-STD-810H tested |
+| **Keyboard, Trackpad & Stylus** | Spill-resistant backlit enterprise keyboard • Multi-touch Precision Clickpad • Non-touch matte panel |
+| **Webcam, Audio & Biometrics** | FHD 1080p RGB/IR camera with physical privacy shutter • Discrete TPM 2.0 • Dual stereo speakers • 100-Day Dell Refurbished Direct Warranty |
+
+> **🔍 Curatorial Audit & Engineering Verdict:**  
+> NEW DECEMBER CYBER WEEK CHAMPION ($377.00 / ~৳50,895 landed): Verified live with Dell Refurbished promo code `CYBER3480` (55% off + free US ground shipping). Unlocks a 13th Gen 10-core Intel Core i7-1355U mobile workstation with 16GB RAM (2× un-soldered SODIMM slots upgradeable to 64GB), 256GB PCIe Gen 4 NVMe SSD, dual Thunderbolt 4 (40Gbps eGPU ready), RJ-45 Ethernet, and 100-Day Dell Direct Warranty inside the prime sub-৳55,000 BDT sweet spot.
+
+---
+
+### #58: [Dell Latitude 5440 14.0" Business Laptop - 13th Gen Intel Core i5-1335U / i5-1345U - 8GB/16GB RAM - 256GB/512GB SSD - Dual TB4](https://www.dellrefurbished.com/laptops?model_f[]=Latitude%205440)
+
+| Component Subsystem | Official OEM Specification & Telemetry Breakdown |
+| :--- | :--- |
+| **Tracking ID & SKU** | `dell-latitude-5440-dfs` • **SKU:** `Latitude-5440-CYBER5440` |
+| **Retailer / Channel** | **Dell Refurbished (DFS)** |
+| **Pricing Breakdown** | **$427.34 USD** *(MSRP: $1,299.00 • Coupon `CYBER5440` 54% Off $929+ Base; 16GB/512GB ~$445–$450)* |
+| **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳54,700 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳57,691 BDT** |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
+| **Processor & Silicon Architecture (CPU)** | Intel 13th Gen Raptor Lake-U Core i5-1335U / i5-1345U (10 Cores / 12 Threads, up to 4.70 GHz, 12MB Intel Smart Cache) |
+| **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics (80EU) • **Dual Thunderbolt 4 (40Gbps, full eGPU ready with 4 PCIe lanes)** |
+| **Memory Architecture (RAM)** | 8GB / 16GB DDR4/DDR5 • **2× un-soldered SODIMM slots** (upgradeable up to 64GB total; 16GB+ recommended) |
+| **Storage Subsystem (SSD/HDD)** | 256GB / 512GB PCIe Gen 4 x4 NVMe M.2 2230/2280 SSD |
+| **Display Panel & Visuals** | 14.0" 16:9 Full HD (1920x1080) IPS Anti-glare display |
+| **I/O Connectivity & Bus Speeds** | 2× Thunderbolt 4 (40Gbps, PD, DP 1.4); 2× USB 3.2 Gen 1 Type-A; 1× HDMI 2.0; 1× RJ-45 Gigabit Ethernet; 1× 3.5mm audio jack |
+| **Card Reader & Expandability** | Optional SmartCard / MicroSD depending on configuration + RJ-45 Ethernet |
+| **Battery, Power & Thermals** | 3-cell 54Wh Lithium-Ion battery with ExpressCharge • 65W USB Type-C AC Adapter |
+| **Chassis, Materials & Durability** | Bio-based commercial Latitude chassis • Weight: 1.39 kg (3.06 lbs) • MIL-STD-810H durability |
+| **Keyboard, Trackpad & Stylus** | Spill-resistant backlit enterprise keyboard • Multi-touch Precision Clickpad |
+| **Webcam, Audio & Biometrics** | FHD 1080p camera with privacy shutter • Discrete TPM 2.0 • 100-Day Dell Refurbished Direct Warranty |
+
+> **🔍 Curatorial Audit & Engineering Verdict:**  
+> NEW DECEMBER DOORBUSTER ($427.34+ with `CYBER5440`): Dell Refurbished promo code `CYBER5440` slashes 54% off Latitude 5440 inventory with free US shipping ($929 Grade B base drops to $427.34; 16GB/512GB configs ~$445.74–$450.34 from $969–$979). Features 13th Gen 10-core Intel Core i5, 2× un-soldered SODIMM slots (up to 64GB), dual Thunderbolt 4, RJ-45 Ethernet, and 100-Day Dell Direct Warranty.
+
+---
+
 ## 🥉 Tier 3: Value & Convertibles Under $350 USD ($179 – $349 USD)
 
-### #35: [Dell Precision 3550 15.6" Mobile Workstation - Intel Core i5 10th Gen - 8GB/16GB - NVIDIA Quadro P520 2GB - 256GB SSD](https://blairtech.com/scratch-dent-dell-precision-3550-15-6-workstation-laptop-intel-quad-core-i5-10th-gen-i5-10310u-250gb-nvme-8gb-ram-windows-11-home-backlit-keyboard-webcam-s-n-8f24673/)
+### #35: [Dell Precision 3550 15.6" Mobile Workstation - Intel Core i5 10th Gen - 8GB/16GB - NVIDIA Quadro P520 2GB - 256GB SSD](https://www.dellrefurbished.com/workstations?chassis_type_f[]=Laptop)
 
 | Component Subsystem | Official OEM Specification & Telemetry Breakdown |
 | :--- | :--- |
@@ -922,7 +974,7 @@
 | **Retailer / Channel** | **Blair Technology Group** |
 | **Pricing Breakdown** | **$179.99 USD** *(MSRP: $1299.00 • Lowest Seen: $179.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳23,039 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳24,299 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 10th Gen Comet Lake-U Core i5-10310U vPro (4 Cores / 8 Threads, 1.70 GHz base, up to 4.40 GHz Turbo, 6MB Intel Smart Cache, 15W Base TDP / 25W Max) |
 | **Graphics Subsystem (GPU & eGPU)** | NVIDIA Quadro P520 (2GB GDDR5 dedicated VRAM, 384 CUDA Cores, 64-bit bus, 18W TGP, Pascal architecture, ISV-Certified Enterprise Drivers for AutoCAD/SolidWorks) • 1× Thunderbolt 3 eGPU ready |
 | **Memory Architecture (RAM)** | 8GB / 16GB DDR4-2666 MHz memory • 2× un-soldered SODIMM slots (both upgradeable up to 64GB DDR4 with 2× 32GB modules) |
@@ -948,7 +1000,7 @@
 | **Retailer / Channel** | **Lenovo US Outlet / Authorized Refurbished Direct** |
 | **Pricing Breakdown** | **$294.27 USD** *(MSRP: $1199.00 • Lowest Seen: $279.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳37,667 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳39,726 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | AMD Ryzen 5 PRO 5650U (6 Cores / 12 Threads, 2.30 GHz base, up to 4.20 GHz Boost, Zen 3 architecture, 16MB L3 Cache, 15W TDP) OR Intel Core i5-1135G7 (4C/8T) |
 | **Graphics Subsystem (GPU & eGPU)** | AMD Radeon Vega 7 Graphics (7 Compute Units @ 1.8 GHz, DirectX 12) OR Intel Iris Xe (80EU) • Thunderbolt 4 eGPU support on Intel SKU |
 | **Memory Architecture (RAM)** | 16GB DDR4-3200 MHz memory • 8GB or 16GB soldered + 1× open un-soldered DDR4 SODIMM slot (upgradeable up to 40GB or 48GB total DDR4) |
@@ -974,7 +1026,7 @@
 | **Retailer / Channel** | **Woot (An Amazon Company)** |
 | **Pricing Breakdown** | **$319.99 USD** *(MSRP: $1199.00 • Lowest Seen: $299.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳40,959 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳43,199 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 11th Gen Tiger Lake (Intel Core i5-1145G7 (4 Cores / 8 Threads), 10nm SuperFin, 12W–28W configurable TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Supported (Thunderbolt 4 40Gbps eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB/32GB DDR4 or DDR5 • 2× un-soldered SODIMM slots (upgradeable up to 64GB total dual-channel) |
@@ -1000,7 +1052,7 @@
 | **Retailer / Channel** | **Walmart Direct / HP Business Outlet** |
 | **Pricing Breakdown** | **$239.00 USD** *(MSRP: $1099.00 • Lowest Seen: $249.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳30,592 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳32,265 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 10th Gen Comet Lake (Intel Core i5-10210U / i5-10310U (4 Cores / 8 Threads), 14nm, 15W Base TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel UHD Graphics • External eGPU: Supported (Thunderbolt 3/4 40Gbps eGPU ready) |
 | **Memory Architecture (RAM)** | 16GB/32GB DDR4 or DDR5 • 2× un-soldered SODIMM slots (upgradeable up to 64GB total dual-channel) |
@@ -1026,7 +1078,7 @@
 | **Retailer / Channel** | **Lenovo US Outlet / Authorized Refurbished Direct / Discount Computer Depot** |
 | **Pricing Breakdown** | **$259.00 USD** *(MSRP: $1399.00 • Lowest Seen: $249.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳33,152 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳34,965 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 11th Gen Tiger Lake (Intel Core i5-1145G7 vPro / i7-1185G7 (4 Cores / 8 Threads, up to 4.8 GHz), 10nm SuperFin, 12W–28W configurable TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Supported (Thunderbolt 4 40Gbps eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -1052,7 +1104,7 @@
 | **Retailer / Channel** | **Authorized Certified Refurbished / Dell Financial Services** |
 | **Pricing Breakdown** | **$319.00 USD** *(MSRP: $1299.00 • Lowest Seen: $299.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳40,832 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳43,065 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 11th Gen Tiger Lake (Intel Core i5-1145G7 (4 Cores / 8 Threads, up to 4.4 GHz vPro), 10nm SuperFin, 12W–28W configurable TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Supported (Thunderbolt 4 40Gbps eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -1078,7 +1130,7 @@
 | **Retailer / Channel** | **Authorized Certified Refurbished** |
 | **Pricing Breakdown** | **$319.00 USD** *(MSRP: $1399.00 • Lowest Seen: $299.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳40,832 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳43,065 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 11th Gen Tiger Lake (Intel Core i5-1145G7 (4 Cores / 8 Threads, up to 4.4 GHz vPro), 10nm SuperFin, 12W–28W configurable TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Supported (Thunderbolt 4 40Gbps eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -1104,7 +1156,7 @@
 | **Retailer / Channel** | **Authorized Certified Refurbished** |
 | **Pricing Breakdown** | **$335.00 USD** *(MSRP: $1199.00 • Lowest Seen: $320.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳42,880 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳45,225 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 13th Gen Raptor Lake (Intel Core i5-1135G7 (4 Cores / 8 Threads) or AMD Ryzen 5 Pro 5650U, Intel Smart Cache, 15W–45W configurable TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe / AMD Radeon Vega • External eGPU: Not Supported (Standard USB-C 3.2 data/DP only, no PCIe tunneling) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -1130,7 +1182,7 @@
 | **Retailer / Channel** | **Authorized Certified Refurbished** |
 | **Pricing Breakdown** | **$314.99 USD** *(MSRP: $1,399.00 • Lowest Seen: $314.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳40,319 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳42,524 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 13th Gen Raptor Lake (Intel Core i5-1135G7 / i5-1145G7 vPro (4 Cores / 8 Threads, up to 4.4 GHz), Intel Smart Cache, 15W–45W configurable TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Supported (Thunderbolt 4 40Gbps eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -1156,7 +1208,7 @@
 | **Retailer / Channel** | **Lenovo US Outlet / Authorized Refurbished Direct** |
 | **Pricing Breakdown** | **$208.99 USD** *(MSRP: $699.99 • Lowest Seen: $349.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳26,751 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳28,214 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | AMD Ryzen 7 5700U / 7730U (8 Cores / 16 Threads, up to 4.5 GHz) (Official OEM Platform Architecture) |
 | **Graphics Subsystem (GPU & eGPU)** | AMD Radeon Vega 8 Graphics • External eGPU: Not Supported (Standard USB-C 3.2 data/DP only, no PCIe tunneling) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -1182,7 +1234,7 @@
 | **Retailer / Channel** | **B&H Photo Video Used / HP Business Outlet** |
 | **Pricing Breakdown** | **$288.99 USD** *(MSRP: $1449.00 • Lowest Seen: $289.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳36,991 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳39,014 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 11th Gen Tiger Lake (Intel Core i5-1145G7 vPro (4 Cores / 8 Threads, up to 4.4 GHz, 11th Gen), 10nm SuperFin, 12W–28W configurable TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Supported (Thunderbolt 4 40Gbps eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -1208,7 +1260,7 @@
 | **Retailer / Channel** | **Lenovo US Outlet / Authorized Refurbished Direct** |
 | **Pricing Breakdown** | **$306.90 USD** *(MSRP: $1249.00 • Lowest Seen: $299.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳39,283 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳41,432 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | AMD Ryzen 5 PRO 5600U (6 Cores / 12 Threads, 2.30 GHz base, up to 4.20 GHz Boost, Zen 3 architecture, 16MB L3 Cache, 15W TDP) OR Ryzen 7 PRO 5850U (8 Cores / 16 Threads, up to 4.4 GHz) |
 | **Graphics Subsystem (GPU & eGPU)** | AMD Radeon Vega 7 / Vega 8 Graphics (7 or 8 Compute Units up to 2.0 GHz, DirectX 12, supports 2 external displays via USB-C & HDMI) |
 | **Memory Architecture (RAM)** | 16GB DDR4-3200 MHz dual-channel memory • 2× un-soldered SODIMM slots (both upgradeable up to 64GB DDR4-3200; the only sub-$350 360° convertible with dual SODIMM slots!) |
@@ -1234,7 +1286,7 @@
 | **Retailer / Channel** | **Authorized Certified Refurbished / Best Buy Outlet** |
 | **Pricing Breakdown** | **$339.00 USD** *(MSRP: $799.99 • Lowest Seen: $329.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳43,392 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳45,765 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 12th Gen Alder Lake (AMD Ryzen 5 5500U / 7530U (6 Cores / 12 Threads) or Ryzen 7 5700U (8 Cores / 16 Threads), Intel Smart Cache, 15W Base / 55W Turbo Power) |
 | **Graphics Subsystem (GPU & eGPU)** | AMD Radeon Vega Graphics • External eGPU: Not Supported (Standard USB-C 3.2 data/DP only, no PCIe tunneling) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -1260,7 +1312,7 @@
 | **Retailer / Channel** | **Lenovo US Outlet / Authorized Refurbished Direct** |
 | **Pricing Breakdown** | **$319.00 USD** *(MSRP: $1149.00 • Lowest Seen: $299.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳40,832 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳43,065 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 13th Gen Raptor Lake (Intel Core i5-1135G7 (4 Cores / 8 Threads, up to 4.2 GHz) / Core i7-1165G7, Intel Smart Cache, 15W–45W configurable TDP) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Supported (Thunderbolt 4 40Gbps eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB/32GB DDR4 or DDR5 • 2× un-soldered SODIMM slots (upgradeable up to 64GB total dual-channel) |
@@ -1286,7 +1338,7 @@
 | **Retailer / Channel** | **Lenovo US Outlet / Authorized Refurbished Direct** |
 | **Pricing Breakdown** | **$319.00 USD** *(MSRP: $1999.00 • Lowest Seen: $299.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳40,832 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳43,065 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 11th Gen Tiger Lake Core i5-1145G7 vPro / i7-1185G7 vPro (4 Cores / 8 Threads, up to 4.80 GHz Turbo, 12MB Cache, 12W–28W configurable TDP, Intel Evo platform) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics (96 Execution Units / 768 ALUs @ 1.35 GHz, DirectX 12.1, dual Thunderbolt 4 eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB LPDDR4x-4266 MHz dual-channel memory • 100% On-Board Soldered (High-frequency executive memory architecture) |
@@ -1312,7 +1364,7 @@
 | **Retailer / Channel** | **Woot (An Amazon Company)** |
 | **Pricing Breakdown** | **$279.59 USD** *(MSRP: $1299.00 • Lowest Seen: $349.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳35,788 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳37,745 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 12th Gen Alder Lake-U Core i5-1245U vPro (10 Cores / 12 Threads: 2 P-cores up to 4.40 GHz Turbo + 8 E-cores up to 3.30 GHz, 12MB Intel Smart Cache, 15W Base / 55W Turbo, Intel vPro Enterprise management) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics (80 Execution Units, up to 1.20 GHz, DirectX 12.1, QuickSync, dual Thunderbolt 4 eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB DDR4-3200 MHz dual-channel memory • 100% On-Board Soldered (Integrated high-stability memory) |
@@ -1338,7 +1390,7 @@
 | **Retailer / Channel** | **Authorized Certified Refurbished / Woot MAR** |
 | **Pricing Breakdown** | **$275.00 USD** *(MSRP: $1399.00 • Lowest Seen: $349.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳35,200 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳37,125 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 12th Gen Alder Lake-U Core i5-1235U / i5-1245U vPro (10 Cores / 12 Threads: 2 P-cores up to 4.40 GHz + 8 E-cores up to 3.30 GHz, 12MB Intel Smart Cache, 15W Base / 55W Turbo, Intel vPro Enterprise) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics (80EU / 96EU, up to 1.20 GHz, DirectX 12.1, OpenCL 3.0, QuickSync Video, dual Thunderbolt 4 eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB LPDDR4x-4266 MHz dual-channel memory • 100% Soldered (High-efficiency low-power memory meeting 16GB protocol) |
@@ -1364,7 +1416,7 @@
 | **Retailer / Channel** | **Authorized Certified Refurbished / Woot MAR** |
 | **Pricing Breakdown** | **$329.99 USD** *(MSRP: $1299.00 • Lowest Seen: $349.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳42,239 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳44,549 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 12th Gen Alder Lake-U Core i5-1235U / i5-1245U vPro (10 Cores / 12 Threads: 2 Performance Cores up to 4.40 GHz + 8 Efficient Cores up to 3.30 GHz, 12MB Cache, 15W Base / 55W Turbo, Intel vPro Enterprise) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics (80EU / 96EU, up to 1.20 GHz, DirectX 12.1, QuickSync, dual Thunderbolt 4 eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB DDR4-3200 MHz dual-channel memory • 2× un-soldered SODIMM slots (both slots upgradeable up to 64GB DDR4-3200; total modular longevity king) |
@@ -1390,7 +1442,7 @@
 | **Retailer / Channel** | **Micro Center Refurbished / HP Business Outlet** |
 | **Pricing Breakdown** | **$289.99 USD** *(MSRP: $1249.00 • Lowest Seen: $329.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳37,119 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳39,149 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 12th Gen Alder Lake (AMD Ryzen 5 PRO 5650U (6 Cores / 12 Threads, 2.3 GHz base, up to 4.2 GHz Boost, Zen 3), Intel Smart Cache, 15W Base / 55W Turbo Power) |
 | **Graphics Subsystem (GPU & eGPU)** | AMD Radeon Vega 7 Graphics • External eGPU: Not Supported (Standard USB-C 3.2 data/DP only, no PCIe tunneling) |
 | **Memory Architecture (RAM)** | 16GB/32GB DDR4 or DDR5 • 2× un-soldered SODIMM slots (upgradeable up to 64GB total dual-channel) |
@@ -1416,7 +1468,7 @@
 | **Retailer / Channel** | **HP Business Outlet Direct** |
 | **Pricing Breakdown** | **$267.99 USD** *(MSRP: $999.00 • Lowest Seen: $267.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳34,303 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳36,179 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | AMD Ryzen 5 5600U (6 Cores / 12 Threads, 2.3 GHz base, up to 4.2 GHz Max Boost, Zen 3 architecture, 16MB L3 Cache, 15W Base TDP / 25W cTDP, 7nm TSMC process) |
 | **Graphics Subsystem (GPU & eGPU)** | AMD Radeon Vega 7 Graphics (7 Compute Units, 1800 MHz, DirectX 12, hardware VP9/H.265/AV1 decode, supports 3 external displays up to 4K via USB-C DP & HDMI) |
 | **Memory Architecture (RAM)** | 16GB DDR4-3200 MHz dual-channel memory • 2× un-soldered SODIMM slots (both upgradeable up to 32GB/64GB total with standard non-ECC DDR4 SODIMM sticks) |
@@ -1442,7 +1494,7 @@
 | **Retailer / Channel** | **Dell Refurbished (DFS Direct) / Authorized Refurbished** |
 | **Pricing Breakdown** | **$354.99 USD** *(MSRP: $1699.00 • Lowest Seen: $359.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳45,439 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳47,924 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 11th Gen Tiger Lake-U Core i7-1185G7 vPro (4 Cores / 8 Threads, 3.00 GHz base, up to 4.80 GHz Max Turbo, 12MB Intel Smart Cache, 10nm SuperFin, 12W–28W cTDP, Intel vPro Enterprise management) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics (96 Execution Units / 768 ALUs, up to 1.35 GHz, DirectX 12.1, OpenGL 4.6, QuickSync Video hardware AV1/HEVC decode, supports 3 external 4K displays or 1 8K display) • **Dual Thunderbolt 4 / USB4 (40Gbps, full eGPU support with 4 PCIe lanes)** |
 | **Memory Architecture (RAM)** | 16GB LPDDR4x-4266 MHz dual-channel memory • 100% On-Board Soldered (Apex executive tier: satisfies non-negotiable 16GB convertible protocol, zero RAM bottlenecks for multitasking) |
@@ -1470,7 +1522,7 @@
 | **Retailer / Channel** | **Lenovo US Outlet / Authorized Refurbished Direct** |
 | **Pricing Breakdown** | **$349.00 USD** *(MSRP: $1699.00 • Lowest Seen: $339.00)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳44,672 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳47,115 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-11-30T03:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 11th Gen Tiger Lake-U Core i5-1145G7 vPro / Core i7-1185G7 (4 Cores / 8 Threads, 2.60 GHz base, up to 4.40 GHz / 4.80 GHz Max Turbo, 8MB / 12MB Intel Smart Cache, 10nm SuperFin, 12W–28W cTDP, Intel vPro Enterprise management) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics (80EU on i5 / 96EU on i7, up to 1.35 GHz, DirectX 12.1, OpenGL 4.6, QuickSync Video hardware AV1/HEVC decode, supports 3 external 4K displays or 1 8K display) • **Dual Thunderbolt 4 / USB4 (40Gbps, full eGPU support with 4 PCIe lanes)** |
 | **Memory Architecture (RAM)** | 16GB LPDDR4x-4266 MHz dual-channel memory • 100% On-Board Soldered (Apex ultralight executive tier: satisfies non-negotiable 16GB protocol, ultra-high 4266MHz bandwidth, zero RAM bottlenecks) |
@@ -1485,6 +1537,32 @@
 
 > **🔍 Curatorial Audit & Engineering Verdict:**  
 > Sub-৳48k 1.13kg Carbon Fiber Ultralight Flagship: Slashes 79%+ off original $1,699 enterprise MSRP down to $349.00 USD (~৳47,115 landed / ~৳44,672 bank card rate), entering directly into our prime sub-৳48,000 BDT sweet spot. The apex 9th-generation ThinkPad X1 Carbon features an ultralight 1.13 kg (2.49 lbs) carbon fiber and magnesium-aluminum chassis, 11th Gen Intel Core i5-1145G7 vPro / i7-1185G7 processor, 16GB LPDDR4x-4266 dual-channel memory (satisfies 16GB minimum protocol), 512GB PCIe Gen 4 NVMe SSD, modern 16:10 WUXGA 400-nit low-power 100% sRGB display, dual Thunderbolt 4 / USB4 ports (40Gbps full eGPU support), 57Wh battery with Rapid Charge (up to 14+ hours), Dolby Atmos quad speakers, quad 360-degree far-field microphones, Match-on-Chip fingerprint reader, and MIL-STD-810H durability. Backed by Allstate 1-to-2 Year Certified Refurbished Warranty.
+
+---
+
+### #59: [Dell Latitude 9410 14.0" FHD 2-in-1 Touch Laptop - Intel Core i5-10310U vPro - 16GB RAM - 512GB SSD - CNC Aluminum](https://computers.woot.com)
+
+| Component Subsystem | Official OEM Specification & Telemetry Breakdown |
+| :--- | :--- |
+| **Tracking ID & SKU** | `dell-latitude-9410-2in1-woot` • **SKU:** `Latitude-9410-2in1-Woot` |
+| **Retailer / Channel** | **Woot! Computers (Amazon Subsidiary)** |
+| **Pricing Breakdown** | **$339.99 USD** *(MSRP: $1,799.00 • Lowest Seen: $339.99)* |
+| **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳43,519 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳45,899 BDT** |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
+| **Processor & Silicon Architecture (CPU)** | Intel 10th Gen Comet Lake-U Core i5-10310U vPro (4 Cores / 8 Threads, 1.70 GHz base, up to 4.40 GHz Turbo, 6MB Smart Cache) |
+| **Graphics Subsystem (GPU & eGPU)** | Intel UHD Graphics • **Dual Thunderbolt 3 (40Gbps, Power Delivery, DisplayPort, eGPU ready)** |
+| **Memory Architecture (RAM)** | 16GB LPDDR3-2133 MHz dual-channel memory • On-board Soldered (Meets strict 16GB non-negotiable convertible protocol) |
+| **Storage Subsystem (SSD/HDD)** | 512GB PCIe NVMe M.2 2280 SSD • User-upgradeable M.2 2280 slot |
+| **Display Panel & Visuals** | 14.0" 16:9 FHD (1920x1080) IPS 360° Convertible Touchscreen, Corning Gorilla Glass 6 DX, Anti-reflective & Anti-smudge, Active Pen support |
+| **I/O Connectivity & Bus Speeds** | 2× Thunderbolt 3 (40Gbps, PD, DP); 2× USB 3.2 Gen 1 Type-A; 1× HDMI 2.0; 1× MicroSD 4.0 card reader; 1× 3.5mm Universal Audio Jack |
+| **Card Reader & Expandability** | MicroSD 4.0 Media Card Reader |
+| **Battery, Power & Thermals** | 4-cell 52Wh or 6-cell 78Wh Lithium-Ion battery with ExpressCharge • 65W USB Type-C AC Adapter |
+| **Chassis, Materials & Durability** | CNC-Machined Brushed Aluminum Unibody with diamond-cut edges • Weight: 1.36 kg (3.0 lbs) • MIL-STD-810G/H tested |
+| **Keyboard, Trackpad & Stylus** | Spill-resistant backlit enterprise keyboard • Glass Precision Clickpad • Active Pen support |
+| **Webcam, Audio & Biometrics** | HD/IR webcam with Windows Hello • Match-on-Chip Fingerprint Reader • Discrete TPM 2.0 • Quad-array mics & top-firing speakers • Windows 11 Pro |
+
+> **🔍 Curatorial Audit & Engineering Verdict:**  
+> NEW SUB-৳46k 9000-SERIES CNC CONVERTIBLE: Active on Woot Computers at $339.99 USD (~৳45,899 landed / ~৳43,519 bank card rate). Dell's 9000-series flagship 2-in-1 with CNC-machined aluminum unibody, 16GB RAM (meets strict 16GB convertible protocol), 512GB NVMe SSD, dual Thunderbolt 3 ports, MicroSD slot, and Windows 11 Pro. Watch Woot promo `WOOTPC20` (extra 20% off eligible laptops through Dec 8, 2026).
 
 ---
 
@@ -4259,5 +4337,22 @@ The following models were investigated, benchmarked, or tracked during prior swe
 
 ---
 
-<sub>The Master Directory of All Checked Laptop Deals is maintained and verified continuously with manufacturer-grade technical telemetry by the Black Friday Deal Tracker (56 active serialized models + 126 archived/disqualified listings = 182 total audited).</sub>
+### #A127: HP OmniBook 3 14" 2K OLED Copilot+ PC (Snapdragon X X1-26-100, 8GB Soldered LPDDR5X, 256GB SSD - 2025–2026 Models) $399.99 Best Buy Post-Cyber Week Doorbuster Featuring Permanently Soldered 8GB RAM Trap Violating Strict 16GB Protocol, Windows-on-ARM Prism Emulation & Legacy Driver/CUDA/Linux Barriers, 240Hz OLED PWM Flicker & Burn-In Vulnerability, and No Thunderbolt 4 eGPU Support (14.0" 16:10 2K 1920x1200 OLED Non-Touch, Qualcomm Snapdragon X X1-26-100 8-Core/8-Thread up to 2.97 GHz ARM64 + Hexagon 45 TOPS NPU, Qualcomm Adreno iGPU, 8GB Soldered LPDDR5X, 256GB PCIe Gen 4 NVMe M.2 SSD)
+* **Retailer / Platform:** Best Buy Direct Holiday Doorbuster • **SKUs:** `OmniBook-3-14-OLED`, `X1-26-100-8GB`
+* **Promotional Price:** **$399.99 USD** (~৳51,199 bank / ~৳53,999 landed) *(Original MSRP: $599.99)*
+* **Audit Status:** `DISQUALIFIED / STRICT 16GB MEMORY PROTOCOL VIOLATION WITH 100% PERMANENTLY SOLDERED 8GB LPDDR5X RAM CEILING, WINDOWS-ON-ARM (ARM64) PRISM X86/X64 EMULATION & LEGACY DRIVER/VPN/ANTI-CHEAT INCOMPATIBILITIES, ABSENCE OF NATIVE NVIDIA CUDA/TENSORRT & STANDARD X86 LINUX DUAL-BOOT SUPPORT, 240HZ OLED LOW-FREQUENCY PWM FLICKER & STATIC TASKBAR BURN-IN RISK, AND ABSENCE OF THUNDERBOLT 4 EGPU TUNNELING: HEAVILY PROMOTED AT BEST BUY FOR $399.99 ($200 OFF) AS AN ULTRA-CHEAP "2K OLED COPILOT+ AI PC", BUT COMPROMISED BY SEVERE 8GB MEMORY STARVATION AND ARM64 SOFTWARE LOCK-IN.`
+* **Audit Verdict:** **REJECTED UNDER STRICT 16GB MEMORY PROTOCOL, X86/X64 SOFTWARE & DRIVER COMPATIBILITY STANDARDS, CUDA/LINUX INTEROPERABILITY GATES, OLED PWM VISUAL ERGONOMICS & BURN-IN STANDARDS, AND THUNDERBOLT 4 EGPU CRITERIA.** Heavily featured in Best Buy's December 2026 post-Cyber Week lineup at $399.99, tempting buyers with a 2K OLED panel and Copilot+ branding, but failing multiple critical evaluation gates:
+  1. **100% Permanently Soldered 8GB Memory Ceiling:** The 8GB LPDDR5X memory is permanently soldered onto the motherboard with zero SODIMM expansion slots. Under Windows 11, background Copilot/AI services, browser tabs, and unified Adreno iGPU allocations consume nearly all 8GB immediately, forcing continuous NVMe SSD swap thrashing.
+  2. **Windows-on-ARM (Snapdragon X X1-26-100) Emulation & Driver Barriers:** Like #A126, the ARM64 Qualcomm silicon relies on Prism emulation for x86/x64 apps, creating friction or outright failure for legacy hardware drivers, enterprise VPN kernel clients, engineering CAD tools, native x86 Linux dual-boot, and NVIDIA CUDA/TensorRT workloads.
+  3. **240Hz OLED PWM Eye Strain & Static Taskbar Burn-In:** Low-frequency PWM dimming below 60% brightness causes eye fatigue during long text/code sessions, and static Windows taskbars risk differential OLED burn-in.
+  4. **No Thunderbolt 4 / eGPU Support:** USB-C ports lack Intel Thunderbolt 4 PCIe tunneling for external GPU docks.
+  5. **Superior Actively Tracked x86-64 Alternatives in Our Suite (Same or Lower Price!):**
+     * **Dell Precision 3480 (#57 at $377.00 / ~৳50,895 landed with `CYBER3480`):** 13th Gen Intel Core i7-1355U (10C/12T), **16GB RAM (2× un-soldered SODIMM slots up to 64GB)**, dual Thunderbolt 4 (40Gbps eGPU ready), RJ-45 Ethernet, and 100-Day Dell Warranty!
+     * **Dell Latitude 7440 Touch (#22 at $403.73 / ~৳54,504 landed with `AF7440LATSD`):** 13th Gen Core i5-1345U vPro, **16GB LPDDR5**, 16:10 FHD+ IPS Touch (zero OLED PWM/burn-in), and dual TB4!
+     * **Lenovo ThinkPad T14 Gen 3 (#30 at $369.00 / ~৳49,815 landed):** 12th Gen Intel / Ryzen 6000 PRO, **un-soldered SODIMM slot (up to 48GB)**, 14.0" 16:10 WUXGA IPS, dual TB4/USB4, and RJ-45!
+     * **ThinkPad X1 Yoga Gen 6 (#25 at $328.99 / ~৳44,414 landed):** CNC aluminum 360° convertible, **16GB RAM**, 400-nit 16:10 IPS Touch, **garaged ThinkPad Pen Pro**, dual TB4, and 4G LTE!
+
+---
+
+<sub>The Master Directory of All Checked Laptop Deals is maintained and verified continuously with manufacturer-grade technical telemetry by the Black Friday Deal Tracker (59 active serialized models + 127 archived/disqualified listings = 186 total audited).</sub>
 </div>
