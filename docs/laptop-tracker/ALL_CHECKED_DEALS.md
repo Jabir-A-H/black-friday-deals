@@ -2,9 +2,9 @@
 ### Complete Exhaustive Telemetry, OEM Hardware Configurations, Pricing History, and Curatorial Verdicts
 
 [![Status](https://img.shields.io/badge/Directory-Active%20Archive-brightgreen?style=for-the-badge&logo=github)](https://github.com/Jabir-A-H/black-friday-deals)
-[![Total Audited](https://img.shields.io/badge/Total%20Audited-186%20Listings-blue?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
-[![Active Curated](https://img.shields.io/badge/Active%20Tracked-59%20Models-success?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
-[![Archived / Filtered](https://img.shields.io/badge/Archived%20%2F%20Filtered-127%20Listings-lightgrey?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
+[![Total Audited](https://img.shields.io/badge/Total%20Audited-192%20Listings-blue?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
+[![Active Curated](https://img.shields.io/badge/Active%20Tracked-63%20Models-success?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
+[![Archived / Filtered](https://img.shields.io/badge/Archived%20%2F%20Filtered-129%20Listings-lightgrey?style=for-the-badge)](https://github.com/Jabir-A-H/black-friday-deals)
 [![Back to Dashboard](https://img.shields.io/badge/%E2%86%90%20Back%20To-Main%20Dashboard-purple?style=for-the-badge)](../../README.md)
 
 **This comprehensive directory records every single laptop deal inspected, benchmarked, monitored, or archived across US retail and certified refurbished channels for the Black Friday Deal Tracker.**  
@@ -18,7 +18,7 @@
 * **[🥇 Tier 1: High Budget ($450 – $550 USD)](#-tier-1-high-budget-450--550-usd)** — RTX 4050/3050 GPUs, 10-core 12th/13th Gen, 32GB RAM
 * **[🥈 Tier 2: Mid Budget ($350 – $450 USD)](#-tier-2-mid-budget-350--450-usd)** — 16:10 Touchscreens, 360° convertibles, dual SODIMM workhorses, 12th Gen ThinkPads
 * **[🥉 Tier 3: Value Under $350 USD ($179 – $349 USD)](#-tier-3-value--convertibles-under-350-usd-179--349-usd)** — Sub-৳45k sweet spot, dual SODIMM 2-in-1s, ISV Quadro workstations
-* **[📦 Historical Archives & Disqualified Listings (#A1 – #A127)](#-historical-archives--disqualified-listings)** — Sold-out models, superseded configs, and throttled hardware warnings
+* **[📦 Historical Archives & Disqualified Listings (#A1 – #A129)](#-historical-archives--disqualified-listings)** — Sold-out models, superseded configs, and throttled hardware warnings
 
 ---
 
@@ -212,9 +212,9 @@
 | :--- | :--- |
 | **Tracking ID & SKU** | `lenovo-yoga-7i-16-touch` • **SKU:** `Yoga-7i-16-Ultra` |
 | **Retailer / Channel** | **Best Buy** |
-| **Pricing Breakdown** | **$649.99 USD** *(MSRP: $999.99 • Lowest Seen: $599.99 • Cyber Monday Wave)* |
+| **Pricing Breakdown** | **$649.99 USD** *(MSRP: $999.99 • Lowest Seen: $599.99 • Ultra 7 256V Wave: $729.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳83,199 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳87,749 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-08T01:18:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel Core Ultra 5 125U / Ultra 7 155U (Meteor Lake, 12 Cores / 14 Threads: 2 P-cores up to 4.30/4.80 GHz + 8 E-cores up to 3.60/3.80 GHz + 2 LPE-cores, 12MB Cache, 15W Base / 57W Turbo, Intel AI Boost NPU) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Graphics / Intel Arc Graphics (4 Xe-cores or 7 Xe-cores, DirectX 12 Ultimate, AV1 hardware decode, supports 3 external 4K displays) |
 | **Memory Architecture (RAM)** | 16GB LPDDR5x-7467 MHz ultra-fast dual-channel memory • 100% Soldered (Ultra-high frequency for responsive multitasking and NPU data handling) |
@@ -266,7 +266,7 @@
 | **Retailer / Channel** | **Best Buy** |
 | **Pricing Breakdown** | **$649.99 USD** *(MSRP: $999.99 • Lowest Seen: $649.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳83,199 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳87,749 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-08T01:18:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel Meteor Lake Core Ultra (Intel Core Ultra 5 226V (8 Cores: 4 Lion Cove P-cores + 4 Skymont E-cores, up to 4.5 GHz, Lunar Lake with 40+ TOPS NPU)) with Intel AI Boost NPU engine (15W–28W Base / up to 115W Turbo) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Arc Graphics 130V (Xe2 architecture with direct Ray Tracing & XMX AI engines) • External eGPU: Supported (Thunderbolt 4 40Gbps eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -280,7 +280,59 @@
 | **Webcam, Audio & Biometrics** | FHD 1080p or 720p HD webcam with physical privacy shutter • Match-on-chip fingerprint reader • Discrete TPM 2.0 security chip • Stereo speakers with Dolby Audio / Waves MaxxAudio |
 
 > **🔍 Curatorial Audit & Engineering Verdict:**  
-> Next-Gen Lunar Lake Copilot+ 2-in-1 Doorbuster: Slashes $350 (35% off $999.99 MSRP) down to $649.99 (~৳87,749 landed / ~৳83,199 bank card rate) in Best Buy's Early Black Friday event. Powered by Intel's breakthrough Core Ultra 5 226V (Lunar Lake) with on-package 16GB LPDDR5X-8533 RAM and dedicated 40+ TOPS AI NPU, delivering unmatched power efficiency and up to 20+ hours of battery life. Features a 14.0-inch 360-degree rotating 2K touchscreen, 512GB PCIe Gen 4 SSD, dual Thunderbolt 4 / USB4 ports (40Gbps full eGPU support), all-aluminum unibody in Atmospheric Blue, and direct 1-year manufacturer warranty.
+> Next-Gen Lunar Lake Copilot+ 2-in-1 Doorbuster: Slashes $350 (35% off $999.99 MSRP) down to $649.99 (~৳87,749 landed / ~৳83,199 bank card rate) in Best Buy's Early Black Friday event. Powered by Intel's breakthrough Core Ultra 5 226V (Lunar Lake) with on-package 16GB LPDDR5X-8533 RAM and dedicated 40+ TOPS AI NPU, delivering unmatched power efficiency and up to 20+ hours of battery life. Features a 14.0-inch 360-degree rotating 2K touchscreen, 512GB PCIe Gen 4 SSD, dual Thunderbolt 4 / USB4 ports (40Gbps full eGPU support), all-aluminum unibody in Atmospheric Blue, and direct 1-year manufacturer warranty. Dec 7 update: Best Buy Open-Box Good 16" Core Ultra 5 2K OLED variants also spotted down to ~$389 in local store clearances.
+
+---
+
+### #61: [Lenovo IdeaPad Slim 3 15.3" WUXGA Touch Laptop - AMD Ryzen 7 170 (8C/16T) - 16GB DDR5 - 512GB SSD](https://www.walmart.com/search?q=Lenovo+IdeaPad+Slim+3+15.3+Ryzen+7+16GB+512GB)
+
+| Component Subsystem | Official OEM Specification & Telemetry Breakdown |
+| :--- | :--- |
+| **Tracking ID & SKU** | `lenovo-ideapad-slim-3-15arp10-walmart` • **SKU:** `15ARP10-Ryzen7-170` |
+| **Retailer / Channel** | **Walmart Direct** |
+| **Pricing Breakdown** | **$579.00 USD** *(MSRP: $999.99 • 42% Off December Holiday Sale)* |
+| **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳74,112 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳78,165 BDT** |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T13:15:00+06:00` |
+| **Processor & Silicon Architecture (CPU)** | AMD Ryzen 7 170 (Rembrandt Refresh / Zen 3+, 4nm/6nm FinFET, 8 Cores / 16 Threads, 3.20 GHz base up to 4.75 GHz Boost, 4MB L2 + 16MB L3 Cache, 45W TDP) |
+| **Graphics Subsystem (GPU & eGPU)** | AMD Radeon 680M Integrated GPU (12 RDNA 2 Compute Units / 768 Shaders, up to 2.20 GHz) • USB-C DisplayPort 1.2 (No Thunderbolt 4) |
+| **Memory Architecture (RAM)** | 16GB DDR5-4800 MHz • Un-soldered DDR5 SODIMM slot architecture (expandable up to 24GB/32GB depending on sub-model layout) |
+| **Storage Subsystem (SSD/HDD)** | 512GB PCIe Gen 4 x4 NVMe M.2 2242 SSD • User-upgradeable M.2 NVMe slot |
+| **Display Panel & Visuals** | 15.3" 16:10 WUXGA (1920x1200) IPS Anti-glare Touchscreen, 300 nits brightness, 60Hz refresh rate |
+| **I/O Connectivity & Bus Speeds** | 1× USB-C 3.2 Gen 1 (5Gbps, USB Power Delivery 3.0 45–65W, DisplayPort 1.2); 2× USB-A 3.2 Gen 1 (5Gbps); 1× HDMI 1.4 (up to 4K @ 30Hz); 1× 3.5mm combo audio jack; DC-in barrel jack |
+| **Card Reader & Expandability** | **Full-size SD Card Reader** (Integrated) |
+| **Battery, Power & Thermals** | 50Wh / 60Wh Rechargeable Li-ion Battery with Rapid Charge Boost (2 hrs runtime in 15 min) • 65W AC Adapter |
+| **Chassis, Materials & Durability** | Slim 15.3" 16:10 productivity chassis in Arctic/Luna Grey • Backlit keyboard • Webcam privacy shutter |
+| **Keyboard, Trackpad & Stylus** | Full-size backlit chiclet keyboard with numeric keypad • Precision Multi-Touch Touchpad • Capacitive 10-point multi-touch IPS panel |
+| **Webcam, Audio & Biometrics** | 720p HD webcam with physical privacy shutter • Wi-Fi 6 + Bluetooth 5.3 • Firmware TPM 2.0 • Dual stereo speakers |
+
+> **🔍 Curatorial Audit & Engineering Verdict:**  
+> NEW DEC 7 TIER 4 TOUCH DISCOVERY (42% OFF / $579.00 vs $999.99 MSRP): Live on Walmart Direct (~৳78,165 landed / ~৳74,112 bank). Stands apart from cheap 8GB soldered IdeaPad traps (#A128) by combining a taller 15.3" 16:10 WUXGA 300-nit IPS Touchscreen with an 8-core/16-thread 45W AMD Ryzen 7 170 (Zen 3+), 12-CU RDNA 2 Radeon 680M iGPU, 16GB DDR5-4800 SODIMM memory, 512GB PCIe 4.0 SSD, and full-size SD card reader.
+
+---
+
+### #62: [Acer Aspire 16 AI 16.0" 16:10 120Hz Touch Laptop - Intel Core Ultra 7 256V - 16GB LPDDR5X - 512GB SSD - Copilot+ PC](https://www.woot.com/category/computers/laptops)
+
+| Component Subsystem | Official OEM Specification & Telemetry Breakdown |
+| :--- | :--- |
+| **Tracking ID & SKU** | `acer-aspire-16-ai-ultra7-woot` • **SKU:** `A16-52M-Ultra7-256V` |
+| **Retailer / Channel** | **Woot! Computers (Amazon Subsidiary)** |
+| **Pricing Breakdown** | **$592.00 USD** *(MSRP: $999.99 • Woot $740.00 Sale − 20% Promo `WOOTPC20` = 41% Off MSRP)* |
+| **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳75,776 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳79,920 BDT** |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-08T01:18:00+06:00` |
+| **Processor & Silicon Architecture (CPU)** | Intel Core Ultra 7 256V (Lunar Lake, 8 Cores / 8 Threads: 4 Lion Cove P-cores + 4 Skymont E-cores up to 4.80 GHz, 12MB Intel Smart Cache, Intel AI Boost NPU @ 47 TOPS) |
+| **Graphics Subsystem (GPU & eGPU)** | Intel Arc Graphics 140V (8 Xe2-cores with Ray Tracing & XMX AI engines) • **Dual USB4 / Thunderbolt 4 (40Gbps, Power Delivery, DisplayPort, full eGPU ready)** |
+| **Memory Architecture (RAM)** | 16GB LPDDR5X-8533 MHz On-Package Unified Memory • Non-upgradeable on-package Lunar Lake design (satisfies 16GB minimum protocol) |
+| **Storage Subsystem (SSD/HDD)** | 512GB PCIe Gen 4 x4 NVMe M.2 2280 SSD • User-upgradeable M.2 NVMe bay |
+| **Display Panel & Visuals** | 16.0" 16:10 WUXGA (1920x1200) Acer ComfyView Anti-glare IPS Touchscreen, **120Hz refresh rate** |
+| **I/O Connectivity & Bus Speeds** | 2× USB4 / Thunderbolt 4 Type-C (40Gbps, PD + DP); 2× USB 3.2 Gen 2 Type-A (1× Power-Off Charging); 1× HDMI 2.1; **1× MicroSD card reader**; 1× 3.5mm combo jack; **Wi-Fi 7 (802.11be) + Bluetooth 5.4** |
+| **Card Reader & Expandability** | MicroSD Media Card Reader (Integrated) |
+| **Battery, Power & Thermals** | 3-cell 65Wh Lithium-Ion battery (multi-day 10–15+ hour Lunar Lake efficiency) • 65W USB-C Power Adapter |
+| **Chassis, Materials & Durability** | Lightweight aluminum chassis with 180° lay-flat hinge |
+| **Keyboard, Trackpad & Stylus** | Full-size backlit keyboard with numeric pad • Precision Touchpad • 10-point capacitive Touchscreen |
+| **Webcam, Audio & Biometrics** | FHD/QHD Copilot+ webcam with Windows Hello • Discrete TPM 2.0 • Dual stereo speakers |
+
+> **🔍 Curatorial Audit & Engineering Verdict:**  
+> NEW DEC 8 TIER 4 LUNAR LAKE TOUCH DISCOVERY (41% OFF MSRP / $592.00 WITH `WOOTPC20`): Slashed from $740.00 sale price ($999.99 MSRP) down to $592.00 USD (~৳79,920 landed / ~৳75,776 bank) during the final hours of Woot's `WOOTPC20` December event (ending Dec 7 / Dec 8 12:00 AM CT). Delivers flagship Intel Core Ultra 7 256V Lunar Lake silicon (47 TOPS NPU + Intel Arc 140V iGPU), 16GB LPDDR5X-8533, 512GB PCIe 4.0 SSD, smooth 120Hz 16:10 WUXGA IPS Touch display, dual USB4/Thunderbolt 4 ports, MicroSD reader, HDMI 2.1, and Wi-Fi 7.
 
 ---
 
@@ -442,6 +494,32 @@
 
 ---
 
+### #63: [Acer Aspire Go 15 15.6" FHD IPS Laptop - AMD Ryzen 7 7730U (8C/16T) - 16GB DDR4 - 512GB SSD - USB-C PD](https://www.woot.com/category/computers/laptops)
+
+| Component Subsystem | Official OEM Specification & Telemetry Breakdown |
+| :--- | :--- |
+| **Tracking ID & SKU** | `acer-aspire-go-15-r7-woot` • **SKU:** `AG15-41-R7-7730U` |
+| **Retailer / Channel** | **Woot! Computers (Amazon Subsidiary)** |
+| **Pricing Breakdown** | **$480.00 USD** *(MSRP: $699.99 • Woot $600.00 Sale − 20% Promo `WOOTPC20`)* |
+| **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳61,440 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳64,800 BDT** |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-08T01:18:00+06:00` |
+| **Processor & Silicon Architecture (CPU)** | AMD Ryzen 7 7730U (Zen 3 Barcelo-R, 8 Cores / 16 Threads, 2.00 GHz base up to 4.50 GHz Max Boost, 16MB L3 Cache, 15W TDP) |
+| **Graphics Subsystem (GPU & eGPU)** | AMD Radeon Vega 8 Graphics • USB 3.2 Gen 2 Type-C (10Gbps, 65W USB-PD + DisplayPort Alt Mode; No Thunderbolt 4) |
+| **Memory Architecture (RAM)** | **16GB DDR4-3200 MHz** • **2× un-soldered DDR4 SODIMM slots** (Dual-channel upgradeable up to 32GB total) |
+| **Storage Subsystem (SSD/HDD)** | 512GB PCIe Gen 3/4 NVMe M.2 2280 SSD • User-upgradeable M.2 NVMe slot |
+| **Display Panel & Visuals** | 15.6" 16:9 Full HD (1920x1080) ComfyView **IPS** Anti-glare display (Non-touch) |
+| **I/O Connectivity & Bus Speeds** | 1× USB 3.2 Gen 2 Type-C (10Gbps, 65W USB Power Delivery + DisplayPort); 2× USB 3.2 Gen 1 Type-A; 1× HDMI 2.1; 1× 3.5mm combo jack; Wi-Fi 6 + Bluetooth |
+| **Card Reader & Expandability** | None (Requires external USB-C hub) |
+| **Battery, Power & Thermals** | 50Wh Lithium-Ion battery • 65W AC / USB-C PD charging |
+| **Chassis, Materials & Durability** | Slim 15.6" Aspire Go productivity chassis with numeric keypad |
+| **Keyboard, Trackpad & Stylus** | Full-size keyboard with numeric pad • Precision Touchpad • Non-touch clamshell |
+| **Webcam, Audio & Biometrics** | 720p HD webcam with Acer TNR noise reduction • Firmware TPM 2.0 • Dual stereo speakers |
+
+> **🔍 Curatorial Audit & Engineering Verdict:**  
+> NEW DEC 8 TIER 1 RYZEN 7 UPGRADEABLE PICK ($480.00 WITH `WOOTPC20` vs $600.00 SALE / $699.99 MSRP): Unlike the disqualified 8GB soldered Core i3-N305 / Ryzen 3 Aspire Go configs (#A15), this Ryzen 7 7730U `AG15-41/42` configuration delivers 8-core/16-thread Zen 3 compute, a true IPS FHD panel, **2× un-soldered DDR4 SODIMM slots** (up to 32GB), 512GB NVMe SSD, HDMI 2.1, and full-function 65W USB-C Power Delivery + DisplayPort at $480.00 (~৳64,800 landed / ~৳61,440 bank) with `WOOTPC20`.
+
+---
+
 ## 🥈 Tier 2: Mid Budget ($350 – $450 USD)
 
 ### #17: [Dell Latitude 7430 14.0" FHD 2-in-1 Touch Laptop - Intel Core i7-1265U - 16GB RAM - 256GB SSD](https://computers.woot.com/offers/dell-latitude-7430-2in1-i7-1265u-16gb-256gb-w11p-1)
@@ -522,15 +600,15 @@
 
 ---
 
-### #20: [Dell Latitude 7430 14.0" FHD Touch Laptop - Intel Core i7-1265U - 32GB RAM - 256GB SSD](https://computers.woot.com/offers/dell-latitude-7430-14-fhd-touch-i7-1265u-32gb)
+### #20: [Dell Latitude 7430 14.0" FHD Touch Laptop - Intel Core i7-1265U - 32GB RAM - 256GB SSD](https://www.woot.com/category/computers/laptops)
 
 | Component Subsystem | Official OEM Specification & Telemetry Breakdown |
 | :--- | :--- |
 | **Tracking ID & SKU** | `dell-latitude-7430-touch-32gb-woot` • **SKU:** `Latitude-7430-Touch-32GB` |
 | **Retailer / Channel** | **Woot (An Amazon Company)** |
-| **Pricing Breakdown** | **$449.99 USD** *(MSRP: $1599.00 • Lowest Seen: $449.99)* |
-| **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳57,599 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳60,749 BDT** |
-| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
+| **Pricing Breakdown** | **$499.99 USD** *(MSRP: $1599.00 • Lowest Seen: $449.99)* |
+| **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳63,999 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳67,499 BDT** |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-08T01:18:00+06:00` |
 | **Processor & Silicon Architecture (CPU)** | Intel 12th Gen Alder Lake (Intel Core i7-1265U (10 Cores / 12 Threads, up to 4.8 GHz vPro, 12th Gen), Intel Smart Cache, 15W Base / 55W Turbo Power) |
 | **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics • External eGPU: Supported (Thunderbolt 4 40Gbps eGPU ready with 4 PCIe lanes) |
 | **Memory Architecture (RAM)** | 16GB/32GB LPDDR4x/LPDDR5/LPDDR5x dual-channel memory • 100% Soldered (Verified meets 16GB non-negotiable protocol) |
@@ -544,7 +622,7 @@
 | **Webcam, Audio & Biometrics** | FHD 1080p or 720p HD webcam with physical privacy shutter • Match-on-chip fingerprint reader • Discrete TPM 2.0 security chip • Stereo speakers with Dolby Audio / Waves MaxxAudio |
 
 > **🔍 Curatorial Audit & Engineering Verdict:**  
-> Huge 32GB Touch Doorbuster on Woot: Slashes $1,150 off original $1,599 enterprise MSRP down to $449.99 (~৳60,749 landed / ~৳57,599 bank card rate). Combines a massive 32GB RAM pre-installed configuration with a 10-core 12th Gen Intel Core i7-1265U vPro processor and 14.0-inch Full HD touch display. Delivers dual Thunderbolt 4 ports, enterprise carbon fiber/aluminum build, and Microsoft Authorized Refurbished warranty, completely shattering the price floor for 32GB touch machines.
+> PRICE ADJUSTMENT (+$50.00 to $499.99 / Shifted to Tier 1): Live Woot listing for Dell Latitude 7430 14.0" FHD Touch (i7-1265U, 32GB RAM, 256GB SSD, Windows 11 Pro) adjusted from $449.99 to $499.99 (~৳67,499 landed / ~৳63,999 bank card rate), remaining $1,100 off original $1,599 enterprise MSRP. Combines 32GB RAM with a 10-core 12th Gen Intel Core i7-1265U vPro processor, 14.0-inch Full HD touch display, dual Thunderbolt 4 ports, enterprise carbon fiber/aluminum build, and Microsoft Authorized Refurbished warranty.
 
 ---
 
@@ -964,14 +1042,40 @@
 
 ---
 
+### #60: [Dell Latitude 3440 14.0" FHD Business Laptop - Intel Core i5-1345U (13th Gen) - 16GB DDR4 - 512GB SSD](https://www.woot.com/category/computers/laptops)
+
+| Component Subsystem | Official OEM Specification & Telemetry Breakdown |
+| :--- | :--- |
+| **Tracking ID & SKU** | `dell-latitude-3440-woot` • **SKU:** `Latitude-3440-i5-1345U-16G` |
+| **Retailer / Channel** | **Woot! Computers (Amazon Subsidiary) / Dell Refurbished (DFS Direct)** |
+| **Pricing Breakdown** | **$359.20 USD** *(MSRP: $1,199.00 • Woot $449.00 Base − 20% Promo `WOOTPC20`)* |
+| **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳45,978 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳48,492 BDT** |
+| **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-08T01:18:00+06:00` |
+| **Processor & Silicon Architecture (CPU)** | Intel 13th Gen Raptor Lake-U Core i5-1345U vPro (10 Cores / 12 Threads: 2 Performance Cores up to 4.70 GHz + 8 Efficient Cores, 12MB Intel Smart Cache, 15W Base / 55W Turbo) |
+| **Graphics Subsystem (GPU & eGPU)** | Intel Iris Xe Graphics (80EU) • USB 3.2 Gen 2 Type-C with Power Delivery & DisplayPort Alt Mode (No Thunderbolt 4) |
+| **Memory Architecture (RAM)** | **16GB DDR4-3200 MT/s** • **2× un-soldered DDR4 SODIMM slots** (Dual-channel capable, upgradeable up to 64GB total) |
+| **Storage Subsystem (SSD/HDD)** | 512GB PCIe NVMe M.2 2230/2280 SSD • User-upgradeable M.2 NVMe bay |
+| **Display Panel & Visuals** | 14.0" 16:9 Full HD (1920x1080) IPS Anti-glare display, 60Hz |
+| **I/O Connectivity & Bus Speeds** | 1× USB 3.2 Gen 2 Type-C (PD + DP Alt Mode); 3× USB 3.2 Gen 1 Type-A (1 with PowerShare); 1× HDMI 1.4; **1× Flip-down RJ-45 Gigabit Ethernet (10/100/1000 Mbps)**; 1× Universal Audio Jack (3.5mm) |
+| **Card Reader & Expandability** | RJ-45 Ethernet built-in (No SD card slot; requires USB dongle) |
+| **Battery, Power & Thermals** | 3-cell 42Wh or 54Wh Li-Ion ExpressCharge battery • 65W AC Adapter |
+| **Chassis, Materials & Durability** | Commercial Latitude 3000-series matte chassis • Starting weight: **1.54 kg (3.40 lbs)** • Tested to MIL-STD-810H durability standards |
+| **Keyboard, Trackpad & Stylus** | Spill-resistant commercial keyboard • Large Precision Clickpad • Non-touch clamshell |
+| **Webcam, Audio & Biometrics** | FHD/HD webcam with privacy shutter • Discrete TPM 2.0 • Windows 11 Pro |
+
+> **🔍 Curatorial Audit & Engineering Verdict:**  
+> NEW DEC 7 WOOT DOORBUSTER ($359.20 with `WOOTPC20` / $449.00 base): Verified live on Woot's "Big Deals on Laptops" event (`WOOTPC20` extra 20% off ends Dec 7 / Dec 8 at 12:00 AM CT). Delivers 13th Gen 10-core Intel Core i5-1345U compute, 16GB RAM across 2× completely un-soldered DDR4 SODIMM slots (up to 64GB), 512GB NVMe SSD, and flip-down Gigabit Ethernet under ৳49,000 landed (~৳48,492 landed / ~৳45,978 bank). Note: Lacks Thunderbolt 4 (unlike Latitude 5440/7440) and SD card slot, so choose Precision 3480 ($377) or Latitude 5430 ($329.99) if 40Gbps TB4 eGPU tunneling is mandatory.
+
+---
+
 ## 🥉 Tier 3: Value & Convertibles Under $350 USD ($179 – $349 USD)
 
 ### #35: [Dell Precision 3550 15.6" Mobile Workstation - Intel Core i5 10th Gen - 8GB/16GB - NVIDIA Quadro P520 2GB - 256GB SSD](https://www.dellrefurbished.com/workstations?chassis_type_f[]=Laptop)
 
 | Component Subsystem | Official OEM Specification & Telemetry Breakdown |
 | :--- | :--- |
-| **Tracking ID & SKU** | `dell-precision-3550-workstation` • **SKU:** `Precision-3550-Refurb` |
-| **Retailer / Channel** | **Blair Technology Group** |
+| **Tracking ID & SKU** | `dell-precision-3550-workstation` • **SKU:** `197794344594` |
+| **Retailer / Channel** | **Dell Refurbished (DFS Direct)** |
 | **Pricing Breakdown** | **$179.99 USD** *(MSRP: $1299.00 • Lowest Seen: $179.99)* |
 | **BDT Landed Rate** | **Bank Card Settlement (~128 BDT):** ~৳23,039 BDT<br>**Realistic Landed Cost (~135 BDT):** **~৳24,299 BDT** |
 | **Stock & Verification** | `IN_STOCK` • *Last Checked:* `2026-12-07T11:15:00+06:00` |
@@ -4354,5 +4458,37 @@ The following models were investigated, benchmarked, or tracked during prior swe
 
 ---
 
-<sub>The Master Directory of All Checked Laptop Deals is maintained and verified continuously with manufacturer-grade technical telemetry by the Black Friday Deal Tracker (59 active serialized models + 127 archived/disqualified listings = 186 total audited).</sub>
+### #A128: Lenovo IdeaPad Slim 3i 15.6" Budget Doorbuster (Intel Core i3-N305, 8GB Soldered RAM, 128GB UFS, FHD TN Panel - 2024–2026 Models) $329.99–$349.99 Best Buy Holiday Trap Featuring Permanently Soldered Single-Channel 8GB RAM Violating Strict 16GB Protocol, E-Core-Only Intel Core i3-N305 Silicon, Slow 128GB UFS Flash Storage, Washed-Out TN Viewing-Angle Inversion, and Windows 11 S Mode Lock-In (15.6" 16:9 FHD 1920x1080 TN Anti-Glare Non-Touch, Intel Core i3-N305 8-Core/8-Thread up to 3.8 GHz Alder Lake-N, Intel UHD Graphics, 8GB Soldered Single-Channel RAM, 128GB UFS Storage)
+* **Retailer / Platform:** Best Buy Direct Holiday Promotion • **SKUs:** `6610891` (Best Buy), `82XB00C2US` (Lenovo MTM)
+* **Promotional Price:** **$329.99 – $349.99 USD** (~৳42,239 – ~৳44,799 bank / ~৳44,549 – ~৳47,249 landed)
+* **Audit Status:** `DISQUALIFIED / STRICT 16GB MEMORY PROTOCOL VIOLATION WITH 100% PERMANENTLY SOLDERED SINGLE-CHANNEL 8GB RAM, E-CORE-ONLY ALDER LAKE-N SILICON LACKING PERFORMANCE CORES, SLOW NON-NVME 128GB UFS STORAGE, WASHED-OUT 15.6" TN PANEL WITH VERTICAL COLOR INVERSION, AND WINDOWS 11 S MODE RESTRICTIONS: FREQUENTLY DISCOUNTED TO $329–$349 AT BEST BUY AS AN "8-CORE INTEL CORE i3" BUDGET LAPTOP, BUT OUTCLASSED ON EVERY METRIC BY SUB-$360 ENTERPRISE 16GB/512GB NVME MACHINES.`
+* **Audit Verdict:** **REJECTED UNDER STRICT 16GB MEMORY PROTOCOL, SILICON PERFORMANCE BENCHMARKS (HP ELITEBOOK 840 G8 FLOOR), NVME STORAGE STANDARDS, AND IPS DISPLAY QUALITY GATES.** Despite carrying an "8-core Core i3" marketing badge at $329.99–$349.99, this budget configuration fails multiple core requirements:
+  1. **Strict 16GB Memory Protocol Violation (8GB Soldered Single-Channel):** The `82XB00C2US` configuration permanently solders 8GB of single-channel memory onto the board with zero SODIMM expansion slots, starving modern IDEs, browsers, and multitasking workloads.
+  2. **E-Core-Only Core i3-N305 & 128GB UFS Storage:** The Core i3-N305 consists exclusively of 8 Gracemont Efficiency cores with zero Hyper-Threading and no Performance cores, paired with sluggish 128GB UFS flash storage rather than a true PCIe Gen 4 NVMe SSD.
+  3. **Washed-Out 15.6" TN Panel & Windows 11 S Mode:** Ships with an entry-level TN panel suffering from narrow viewing angles and vertical contrast inversion, plus Windows 11 Home in S Mode requiring manual opt-out.
+  4. **Superior Actively Tracked Alternatives in Our Suite (Same or Lower Price!):**
+     * **Dell Latitude 3440 (#60 at $359.20 / ~৳48,492 landed with `WOOTPC20`):** True 13th Gen 10-core/12-thread Core i5-1345U, **16GB DDR4 across 2× un-soldered SODIMM slots (up to 64GB)**, **512GB PCIe NVMe SSD**, IPS display, and RJ-45 Ethernet!
+     * **Dell Latitude 5330 2-in-1 (#36 at $275.00 / ~৳37,125 landed):** 10-core Core i7-1265U vPro 360° convertible with 16GB RAM, IPS Gorilla Glass 6 DX touchscreen, and dual Thunderbolt 4!
+     * **Dell Latitude 7330 (#38 at $279.59 / ~৳37,745 landed):** 10-core Core i5-1245U vPro, 16GB RAM, **400-nit 100% sRGB IPS display**, ultralight 1.13 kg chassis, and dual TB4!
+     * **HP ProBook 445 G8 (#52 at $267.99 / ~৳36,179 landed):** 6-core/12-thread AMD Ryzen 5 5600U Zen 3, **2× un-soldered SODIMM slots (up to 64GB)**, IPS display, and aluminum deck!
+
+---
+
+### #A129: LG gram Book 15 Touch (Intel Core Ultra 5 115U, 8GB Soldered DDR5, 512GB SSD, 15.6" FHD Touch - 2025–2026 Models) $480.00 Woot `WOOTPC20` Trap Featuring Permanently Soldered 8GB RAM Ceiling Violating Strict 16GB Touch Protocol, Budget 51Wh Battery Starvation, Plastic-Composite "Book" Chassis Flex, and Absence of Thunderbolt 4 eGPU Support (15.6" 16:9 FHD 1920x1080 60Hz 300-Nit IPS Touch, Intel Core Ultra 5 115U, Intel Graphics, 8GB Soldered RAM, 512GB PCIe Gen 4 NVMe SSD)
+* **Retailer / Platform:** Woot! Computers (`WOOTPC20` December Event) / Retail Clearance • **SKUs:** `15U50T`, `15U50U`, `LG-gram-Book-15-8GB`
+* **Promotional Price:** **$480.00 USD** with `WOOTPC20` ($600.00 Woot sale price) (~৳61,440 bank / ~৳64,800 landed)
+* **Audit Status:** `DISQUALIFIED / STRICT 16GB TOUCH MEMORY PROTOCOL VIOLATION WITH PERMANENTLY SOLDERED 8GB RAM, ANEMIC 51WH BATTERY COMPARED TO FLAGSHIP 72WH–80WH LG GRAM CHASSIS, BUDGET PLASTIC-COMPOSITE CHASSIS FLEX AT 1.65 KG, 60HZ 300-NIT BUDGET PANEL, AND NO THUNDERBOLT 4 EGPU SUPPORT: MARKETED UNDER THE "LG GRAM" BRAND AT $480 WITH WOOTPC20, BUT CRIPPLED BY AN 8GB NON-UPGRADEABLE RAM CEILING AND COST-CUT CHASSIS/BATTERY ARCHITECTURE.`
+* **Audit Verdict:** **REJECTED UNDER STRICT 16GB TOUCHSCREEN MEMORY PROTOCOL, CHASSIS STRUCTURAL RIGIDITY GATES, BATTERY CAPACITY STANDARDS, AND THUNDERBOLT 4 EGPU CRITERIA.** Highlighted in Woot's December `WOOTPC20` laptop lineup at $480 ($600 base), leveraging LG's "gram" reputation, but failing multiple core evaluation gates:
+  1. **Strict 16GB Memory Protocol Violation (8GB Soldered RAM):** Like ultra-slim LG gram models, the gram Book solders memory directly onto the motherboard with zero user RAM upgradeability. Paying $480 (~৳64,800 landed) for an 8GB non-upgradeable touchscreen laptop in 2026 guarantees immediate swap thrashing under Windows 11, IDEs, and multitasking.
+  2. **Downgraded 51Wh Battery & 1.65 kg Budget "Book" Chassis:** Unlike flagship magnesium-alloy LG gram 15/16 models (1.1–1.2 kg, 72Wh–80Wh batteries), the budget "gram Book" shifts to a heavier ~1.65 kg chassis with a much smaller 51Wh battery.
+  3. **60Hz Budget Display & No Thunderbolt 4 eGPU Tunneling:** Outclassed at the exact same $480–$592 price range by full 16GB/32GB machines with Thunderbolt 4 / dual-SODIMM expansion.
+  4. **Superior Actively Tracked Alternatives in Our Suite:**
+     * **Dell Latitude 7440 Touch (#24 at $403.73 / ~৳54,504 landed with `AF7440LATSD`):** 13th Gen 10-core Core i5-1345U vPro, **16GB LPDDR5**, 16:10 FHD+ IPS Touch, **dual Thunderbolt 4**, and $76 cheaper!
+     * **Acer Aspire Go 15 (#63 at $480.00 / ~৳64,800 landed with `WOOTPC20`):** Same $480 price with **8-core/16-thread Ryzen 7 7730U**, **16GB DDR4 across 2× un-soldered SODIMM slots (up to 32GB)**, 512GB SSD, and 65W USB-C PD!
+     * **Acer Aspire 16 AI Touch (#62 at $592.00 / ~৳79,920 landed with `WOOTPC20`):** Flagship **Core Ultra 7 256V Lunar Lake**, **16GB LPDDR5X-8533**, 16:10 **120Hz** IPS Touch, **dual USB4/TB4**, and 65Wh battery!
+     * **Dell Precision 3480 (#57 at $377.00 / ~৳50,895 landed with `CYBER3480`):** 13th Gen Core i7-1355U, **16GB RAM (2× un-soldered SODIMM slots up to 64GB)**, dual Thunderbolt 4, and RJ-45 for $103 less!
+
+---
+
+<sub>The Master Directory of All Checked Laptop Deals is maintained and verified continuously with manufacturer-grade technical telemetry by the Black Friday Deal Tracker (63 active serialized models + 129 archived/disqualified listings = 192 total audited).</sub>
 </div>
